@@ -1,0 +1,98 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    background: #fff;
+    color: #111;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    min-height: 100vh;
+}
+
+/* ---------- Barra de navegación izquierda ---------- */
+.lateral {
+    width: 220px;
+    border-right: 1px solid #e5e5e5;
+    padding: 30px 24px;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    flex-shrink: 0;
+}
+
+.marca {
+    font-size: 1.4rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    margin-bottom: 40px;
+}
+
+.lateral nav a {
+    display: block;
+    color: #111;
+    text-decoration: none;
+    padding: 10px 0;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+}
+
+.lateral nav a:hover { text-decoration: underline; }
+
+/* ---------- Contenido ---------- */
+main {
+    flex: 1;
+    padding: 30px 40px;
+}
+
+.portada {
+    padding: 60px 0;
+    border-bottom: 1px solid #e5e5e5;
+    margin-bottom: 30px;
+}
+
+.portada h1 {
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    text-transform: uppercase;
+}
+
+.portada p { color: #666; margin-top: 10px; }
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 24px;
+}
+
+.producto .foto {
+    aspect-ratio: 3 / 4;
+    background: #f2f2f2;
+    margin-bottom: 10px;
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+.producto h3 { font-size: 0.95rem; font-weight: 600; }
+.producto span { color: #666; font-size: 0.9rem; }
+
+footer {
+    margin-top: 50px;
+    color: #999;
+    font-size: 0.8rem;
+}
+
+/* ---------- Móvil: la barra pasa arriba ---------- */
+@media (max-width: 700px) {
+    body { flex-direction: column; }
+    .lateral {
+        width: 100%;
+        height: auto;
+        position: static;
+        border-right: none;
+        border-bottom: 1px solid #e5e5e5;
+        padding: 20px;
+    }
+    .marca { margin-bottom: 10px; }
+    .lateral nav a { display: inline-block; margin-right: 16px; }
+    main { padding: 20px; }
+}
