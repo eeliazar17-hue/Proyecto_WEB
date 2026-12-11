@@ -96,3 +96,22 @@ footer {
     .lateral nav a { display: inline-block; margin-right: 16px; }
     main { padding: 20px; }
 }
+
+/* ---------- Precio + botón comprar ---------- */
+.compra {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 6px;
+}
+
+.comprar {
+    background: #111;
+    color: #fff;
+    border: none;
+    padding: 6px 14px;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.comprar:hover { background: #444; }
