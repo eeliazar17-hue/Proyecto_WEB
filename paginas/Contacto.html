@@ -10,7 +10,7 @@
 <body>
 
     <div class="anuncio">
-        <p>ENVIO GRATIS EN PEDIDOS DE MAS DE 50€ &nbsp;&nbsp;|&nbsp;&nbsp; NUEVA COLECCION DE INVIERNO &nbsp;&nbsp;|&nbsp;&nbsp; DEVOLUCIONES GRATIS DURANTE 30 DIAS</p>
+        <p>ENVÍO GRATIS A PARTIR DE 50 € &nbsp;&nbsp;|&nbsp;&nbsp; NUEVA COLECCIÓN DE INVIERNO &nbsp;&nbsp;|&nbsp;&nbsp; DEVOLUCIONES GRATIS DURANTE 30 DÍAS</p>
     </div>
 
     <header>
@@ -38,73 +38,83 @@
 
         <div class="titulo-pagina">
             <h2>Contacto</h2>
-            <p>¿Tienes alguna duda con un pedido o con una talla? Rellena el formulario y te contestamos.</p>
+            <p>¿Tienes alguna duda con una talla o con un pedido? Escríbenos y te contestamos lo antes posible.</p>
         </div>
 
         <div class="contacto">
 
             <div class="datos">
                 <h3>Horario</h3>
-                <p>De lunes a viernes de 9:00 a 18:00</p>
-                <p>Contestamos en 24-48 horas</p>
+                <p>De lunes a viernes, de 9:00 a 18:00.</p>
+                <p>Contestamos en 24-48 horas.</p>
 
-                <h3>Antes de escribir mira esto</h3>
+                <h3>Antes de escribir</h3>
                 <ol>
-                    <li>Los envíos tardan de 2 a 4 días</li>
-                    <li>El envío es gratis a partir de 50€</li>
-                    <li>Tienes 30 días para devolver la ropa</li>
-                    <li>El número de pedido viene en el correo de la compra</li>
+                    <li>Los pedidos llegan en 2-4 días laborables.</li>
+                    <li>El envío es gratis a partir de 50 €.</li>
+                    <li>Tienes 30 días para devolver la ropa.</li>
+                    <li>El número de pedido viene en el correo de confirmación.</li>
                 </ol>
+
+                <h3>¿Quieres comprar algo?</h3>
+                <p>Hazlo desde la página de <a href="Pedido.html">pedidos</a>.</p>
             </div>
 
-            <!-- formulario -->
-            <form action="#" method="get">
+            <!-- formulario, los mensajes llegan al correo de la tienda -->
+            <form action="https://formsubmit.co/enriquesoguez@gmail.com" method="POST">
+
+                <!-- cosas que pide formsubmit -->
+                <input type="hidden" name="_subject" value="Nuevo mensaje desde la web de Deakachi">
+                <input type="hidden" name="_next" value="https://eeliazar17-hue.github.io/Proyecto_WEB/paginas/Gracias.html">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+                <input type="text" name="_honey" class="oculto" tabindex="-1" autocomplete="off">
 
                 <p class="estado"></p>
 
                 <div class="campo">
                     <label for="nombre">Nombre y apellidos *</label>
-                    <input type="text" id="nombre" name="nombre" placeholder="Ej: Laura Gómez" pattern="[A-Za-zÁÉÍÓÚáéíóúÑñÜü ]{3,50}" title="Solo letras y espacios, minimo 3" required>
+                    <input type="text" id="nombre" name="Nombre" placeholder="Ej: Laura Gómez" pattern="[A-Za-zÁÉÍÓÚÀÈÒÏÜÑÇáéíóúàèòïüñç' \-]{3,50}" title="Solo letras y espacios, mínimo 3" required>
                 </div>
 
                 <div class="campo">
                     <label for="email">Correo electrónico *</label>
-                    <input type="email" id="email" name="email" placeholder="tucorreo@gmail.com" pattern="[a-zA-Z0-9._]+@[a-zA-Z0-9.]+\.[a-z]{2,4}" title="Tiene que ser un correo valido, ej: nombre@gmail.com" required>
+                    <input type="email" id="email" name="email" placeholder="tucorreo@gmail.com" pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}" title="Escribe un correo válido, por ejemplo nombre@gmail.com" required>
                 </div>
 
                 <div class="campo">
                     <label for="telefono">Teléfono *</label>
-                    <input type="tel" id="telefono" name="telefono" placeholder="612345678" pattern="[6789][0-9]{8}" title="9 numeros que empiecen por 6, 7, 8 o 9" required>
+                    <input type="tel" id="telefono" name="Teléfono" placeholder="612 345 678" pattern="(\+34 ?)?[6789]( ?[0-9]){8}" title="Un teléfono de 9 números, por ejemplo 612 345 678" required>
                 </div>
 
                 <div class="campo">
                     <label for="pedido">Número de pedido</label>
-                    <input type="text" id="pedido" name="pedido" placeholder="DK12345" pattern="DK[0-9]{5}" title="DK y 5 numeros">
-                    <small>Solo si tu duda es sobre un pedido (DK + 5 números)</small>
+                    <input type="text" id="pedido" name="Pedido" placeholder="DK12345" pattern="DK[0-9]{5}" title="DK y 5 números, por ejemplo DK12345">
+                    <small>Solo si escribes por un pedido. Lo tienes en el correo de confirmación.</small>
                 </div>
 
                 <div class="campo">
                     <label for="fecha">Fecha del pedido</label>
-                    <input type="date" id="fecha" name="fecha" min="2025-01-01" max="2026-12-31">
+                    <input type="date" id="fecha" name="Fecha" min="2025-01-01">
                 </div>
 
                 <div class="campo">
                     <label>Motivo *</label>
                     <div class="opciones">
-                        <label><input type="radio" name="motivo" value="pedido" required> Un pedido</label>
-                        <label><input type="radio" name="motivo" value="talla"> Tallas</label>
-                        <label><input type="radio" name="motivo" value="devolucion"> Devolución</label>
-                        <label><input type="radio" name="motivo" value="otro"> Otra cosa</label>
+                        <label><input type="radio" name="Motivo" value="Un pedido" required> Un pedido</label>
+                        <label><input type="radio" name="Motivo" value="Tallas"> Tallas</label>
+                        <label><input type="radio" name="Motivo" value="Devolución"> Devolución</label>
+                        <label><input type="radio" name="Motivo" value="Otra cosa"> Otra cosa</label>
                     </div>
                 </div>
 
                 <div class="campo">
                     <label for="mensaje">Mensaje *</label>
-                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuentanos que pasa..." minlength="10" required></textarea>
+                    <textarea id="mensaje" name="Mensaje" rows="5" placeholder="Cuéntanos qué pasa..." minlength="10" required></textarea>
                 </div>
 
                 <div class="campo">
-                    <label class="check"><input type="checkbox" name="privacidad" required> He leído y acepto la política de privacidad *</label>
+                    <label class="check"><input type="checkbox" name="Privacidad" value="Sí" required> Acepto que Deakachi guarde mis datos solo para contestar a este mensaje *</label>
                 </div>
 
                 <input type="submit" value="Enviar" class="boton">
@@ -119,9 +129,7 @@
     <a href="#" class="subir">↑</a>
 
     <footer>
-        <p>© 2026 Deakachi - Ropa oversize</p>
-        <p>Siguenos en <a href="https://www.instagram.com/" target="_blank">Instagram</a> y <a href="https://www.tiktok.com/" target="_blank">TikTok</a></p>
-        <p>Fotos de las prendas: <a href="https://www.bershka.com/es/" target="_blank">Bershka</a>, <a href="https://www.pullandbear.com/es/" target="_blank">Pull&amp;Bear</a> y <a href="https://www.zara.com/es/" target="_blank">Zara</a></p>
+        <p>© 2026 Deakachi</p>
     </footer>
 
 </body>

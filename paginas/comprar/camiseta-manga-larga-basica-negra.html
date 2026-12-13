@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprar Camiseta manga larga básica negra - Deakachi</title>
+    <link rel="stylesheet" href="../../css/Estilo.css">
+</head>
+<body>
+
+    <div class="anuncio">
+        <p>ENVÍO GRATIS A PARTIR DE 50 € &nbsp;&nbsp;|&nbsp;&nbsp; NUEVA COLECCIÓN DE INVIERNO &nbsp;&nbsp;|&nbsp;&nbsp; DEVOLUCIONES GRATIS DURANTE 30 DÍAS</p>
+    </div>
+
+    <header>
+        <a href="../../index.html" class="logo">
+            <img src="../../img/logo.svg" alt="Logo de Deakachi">
+            <h1>DEAKACHI</h1>
+        </a>
+        <nav>
+            <ul class="menu">
+                <li><a href="../../index.html">Inicio</a></li>
+                <li><a href="../Catalogo.html" class="activo">Catálogo</a></li>
+                <li class="desplegable">
+                    <a href="#">Destacados ▾</a>
+                    <ul class="submenu">
+                        <li><a href="../Sudadera.html">Sudadera Stellar</a></li>
+                        <li><a href="../Vaqueros.html">Jeans baggy</a></li>
+                    </ul>
+                </li>
+                <li><a href="../Contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="titulo-pagina">
+            <h2>Comprar</h2>
+            <p>Elige tu talla, cómo quieres recibirlo y cómo vas a pagar.</p>
+        </div>
+
+        <div class="pedido">
+
+            <!-- la prenda que se va a comprar -->
+            <div class="datos prenda-elegida">
+                <img src="https://static.bershka.net/assets/public/ba51/8ea3/7cc74dbcbf88/7470c5b19016/02997134800-a4o/02997134800-a4o.jpg?ts=1784641503405&w=750" alt="Camiseta manga larga básica negra">
+                <p class="nombre-prenda">Camiseta manga larga básica negra</p>
+                <p class="tipo">Camiseta manga larga</p>
+                <p class="precio-prenda">15,99 €</p>
+                <a href="../Catalogo.html">← Elegir otra prenda</a>
+            </div>
+
+            <!-- formulario de compra, llega al correo de la tienda -->
+            <form action="https://formsubmit.co/enriquesoguez@gmail.com" method="POST">
+
+                <!-- cosas que pide formsubmit -->
+                <input type="hidden" name="_subject" value="Nuevo pedido en la web de Deakachi">
+                <input type="hidden" name="_next" value="https://eeliazar17-hue.github.io/Proyecto_WEB/paginas/PedidoRecibido.html">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+                <input type="text" name="_honey" class="oculto" tabindex="-1" autocomplete="off">
+
+                <!-- la prenda ya va puesta -->
+                <input type="hidden" name="Prenda" value="Camiseta manga larga básica negra - 15,99 €">
+
+                <p class="estado"></p>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label>Talla *</label>
+                        <div class="opciones">
+                            <label><input type="radio" name="Talla" value="XS" required> XS</label>
+                            <label><input type="radio" name="Talla" value="S"> S</label>
+                            <label><input type="radio" name="Talla" value="M"> M</label>
+                            <label><input type="radio" name="Talla" value="L"> L</label>
+                            <label><input type="radio" name="Talla" value="XL"> XL</label>
+                        </div>
+                    </div>
+
+                    <div class="campo">
+                        <label for="cantidad">Cantidad *</label>
+                        <input type="number" id="cantidad" name="Cantidad" value="1" min="1" max="5" required>
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="nombre">Nombre y apellidos *</label>
+                    <input type="text" id="nombre" name="Nombre" placeholder="Ej: Laura Gómez" pattern="[A-Za-zÁÉÍÓÚÀÈÒÏÜÑÇáéíóúàèòïüñç' \-]{3,50}" title="Solo letras y espacios, mínimo 3" required>
+                </div>
+
+                <div class="fila">
+                    <div class="campo">
+                        <label for="email">Correo electrónico *</label>
+                        <input type="email" id="email" name="email" placeholder="tucorreo@gmail.com" pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}" title="Escribe un correo válido, por ejemplo nombre@gmail.com" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="telefono">Teléfono *</label>
+                        <input type="tel" id="telefono" name="Teléfono" placeholder="612 345 678" pattern="(\+34 ?)?[6789]( ?[0-9]){8}" title="Un teléfono de 9 números, por ejemplo 612 345 678" required>
+                    </div>
+                </div>
+
+                <!-- como lo quieres recibir -->
+                <div class="pestanas">
+                    <label class="pestana"><input type="radio" name="Entrega" value="Envío a domicilio" checked> 📦<br>Envío a domicilio · 2-4 días</label>
+                    <label class="pestana"><input type="radio" name="Entrega" value="Punto de entrega"> 📍<br>Punto de entrega · 2-4 días</label>
+                </div>
+
+                <!-- resumen: enviar a, envio y pago -->
+                <div class="resumen">
+
+                    <div class="linea">
+                        <p class="linea-titulo">Enviar a</p>
+                        <div class="linea-contenido">
+                            <label for="direccion" class="solo-domicilio">Dirección *</label>
+                            <label for="direccion" class="solo-punto">Punto de entrega *</label>
+                            <input type="text" id="direccion" name="Dirección" minlength="5" maxlength="100" required>
+                            <small class="solo-domicilio">Calle, número, piso y puerta.</small>
+                            <small class="solo-punto">Ej: oficina de Correos de la calle Mayor. Si no conoces ninguno, pon tu calle y te decimos el más cercano.</small>
+
+                            <div class="fila">
+                                <div class="campo">
+                                    <label for="cp">Código postal *</label>
+                                    <input type="text" id="cp" name="CP" placeholder="28013" inputmode="numeric" pattern="[0-5][0-9]{4}" title="5 números, por ejemplo 28013" required>
+                                </div>
+
+                                <div class="campo">
+                                    <label for="ciudad">Ciudad *</label>
+                                    <input type="text" id="ciudad" name="Ciudad" placeholder="Madrid" pattern="[A-Za-zÁÉÍÓÚÀÈÒÏÜÑÇáéíóúàèòïüñç' \-]{2,50}" title="Solo letras" required>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="linea">
+                        <p class="linea-titulo">Envío</p>
+                        <div class="linea-contenido">
+                            <p>3,99 € · <strong>Gratis</strong> a partir de 50 €</p>
+                            <small>Entrega en 2-4 días laborables</small>
+                        </div>
+                    </div>
+
+                    <div class="linea">
+                        <p class="linea-titulo">Pago</p>
+                        <div class="linea-contenido">
+                            <div class="opciones">
+                                <label><input type="radio" name="Pago" value="Tarjeta" required> 💳 Tarjeta</label>
+                                <label><input type="radio" name="Pago" value="Contra reembolso"> 💶 Contra reembolso</label>
+                            </div>
+                            <small class="solo-tarjeta">Al confirmar el pedido te mandamos al correo un enlace de pago seguro. Aquí no tienes que escribir la tarjeta.</small>
+                            <small class="solo-reembolso">Pagas al repartidor (o en el punto de entrega) cuando recibes el pedido.</small>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="campo">
+                    <label for="comentarios">Comentarios</label>
+                    <textarea id="comentarios" name="Comentarios" rows="3" placeholder="Otras prendas que quieras, con su talla, o algo que tenga que saber el repartidor..."></textarea>
+                </div>
+
+                <div class="campo">
+                    <label class="check"><input type="checkbox" name="Privacidad" value="Sí" required> Acepto que Deakachi use mis datos solo para gestionar este pedido *</label>
+                </div>
+
+                <input type="submit" value="Confirmar pedido" class="boton boton-grande">
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <a href="#" class="subir">↑</a>
+
+    <footer>
+        <p>© 2026 Deakachi</p>
+    </footer>
+
+</body>
+</html>
