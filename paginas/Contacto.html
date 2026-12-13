@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang='es'>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Contacto - Deakachi</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' href='../css/Estilo.css'>
+</head>
+<body>
+
+    <div class="anuncio">
+        <p>ENVIO GRATIS EN PEDIDOS DE MAS DE 50€ &nbsp;&nbsp;|&nbsp;&nbsp; NUEVA COLECCION DE INVIERNO &nbsp;&nbsp;|&nbsp;&nbsp; DEVOLUCIONES GRATIS DURANTE 30 DIAS</p>
+    </div>
+
+    <header>
+        <a href="../index.html" class="logo">
+            <img src="../img/logo.svg" alt="Logo de Deakachi">
+            <h1>DEAKACHI</h1>
+        </a>
+        <nav>
+            <ul class="menu">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="Catalogo.html">Catálogo</a></li>
+                <li class="desplegable">
+                    <a href="#">Destacados ▾</a>
+                    <ul class="submenu">
+                        <li><a href="Sudadera.html">Sudadera Stellar</a></li>
+                        <li><a href="Vaqueros.html">Jeans baggy</a></li>
+                    </ul>
+                </li>
+                <li><a href="Contacto.html" class="activo">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="titulo-pagina">
+            <h2>Contacto</h2>
+            <p>¿Tienes alguna duda con un pedido o con una talla? Rellena el formulario y te contestamos.</p>
+        </div>
+
+        <div class="contacto">
+
+            <div class="datos">
+                <h3>Horario</h3>
+                <p>De lunes a viernes de 9:00 a 18:00</p>
+                <p>Contestamos en 24-48 horas</p>
+
+                <h3>Antes de escribir mira esto</h3>
+                <ol>
+                    <li>Los envíos tardan de 2 a 4 días</li>
+                    <li>El envío es gratis a partir de 50€</li>
+                    <li>Tienes 30 días para devolver la ropa</li>
+                    <li>El número de pedido viene en el correo de la compra</li>
+                </ol>
+            </div>
+
+            <!-- formulario -->
+            <form action="#" method="get">
+
+                <p class="estado"></p>
+
+                <div class="campo">
+                    <label for="nombre">Nombre y apellidos *</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej: Laura Gómez" pattern="[A-Za-zÁÉÍÓÚáéíóúÑñÜü ]{3,50}" title="Solo letras y espacios, minimo 3" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">Correo electrónico *</label>
+                    <input type="email" id="email" name="email" placeholder="tucorreo@gmail.com" pattern="[a-zA-Z0-9._]+@[a-zA-Z0-9.]+\.[a-z]{2,4}" title="Tiene que ser un correo valido, ej: nombre@gmail.com" required>
+                </div>
+
+                <div class="campo">
+                    <label for="telefono">Teléfono *</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="612345678" pattern="[6789][0-9]{8}" title="9 numeros que empiecen por 6, 7, 8 o 9" required>
+                </div>
+
+                <div class="campo">
+                    <label for="pedido">Número de pedido</label>
+                    <input type="text" id="pedido" name="pedido" placeholder="DK12345" pattern="DK[0-9]{5}" title="DK y 5 numeros">
+                    <small>Solo si tu duda es sobre un pedido (DK + 5 números)</small>
+                </div>
+
+                <div class="campo">
+                    <label for="fecha">Fecha del pedido</label>
+                    <input type="date" id="fecha" name="fecha" min="2025-01-01" max="2026-12-31">
+                </div>
+
+                <div class="campo">
+                    <label>Motivo *</label>
+                    <div class="opciones">
+                        <label><input type="radio" name="motivo" value="pedido" required> Un pedido</label>
+                        <label><input type="radio" name="motivo" value="talla"> Tallas</label>
+                        <label><input type="radio" name="motivo" value="devolucion"> Devolución</label>
+                        <label><input type="radio" name="motivo" value="otro"> Otra cosa</label>
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label for="mensaje">Mensaje *</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuentanos que pasa..." minlength="10" required></textarea>
+                </div>
+
+                <div class="campo">
+                    <label class="check"><input type="checkbox" name="privacidad" required> He leído y acepto la política de privacidad *</label>
+                </div>
+
+                <input type="submit" value="Enviar" class="boton">
+                <input type="reset" value="Borrar" class="boton borrar">
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <a href="#" class="subir">↑</a>
+
+    <footer>
+        <p>© 2026 Deakachi - Ropa oversize</p>
+        <p>Siguenos en <a href="https://www.instagram.com/" target="_blank">Instagram</a> y <a href="https://www.tiktok.com/" target="_blank">TikTok</a></p>
+        <p>Fotos de las prendas: <a href="https://www.bershka.com/es/" target="_blank">Bershka</a>, <a href="https://www.pullandbear.com/es/" target="_blank">Pull&amp;Bear</a> y <a href="https://www.zara.com/es/" target="_blank">Zara</a></p>
+    </footer>
+
+</body>
+</html>
