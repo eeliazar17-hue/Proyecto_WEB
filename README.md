@@ -21,7 +21,8 @@ Los formularios de contacto y de pedido mandan lo que escribe el cliente al corr
 
 - La primera vez que se envía un formulario, FormSubmit manda un correo para activarlo. Hasta que no se activa no llega nada.
 - No funcionan abriendo el archivo desde el ordenador, solo con la web subida.
-- En la web no se escriben datos de tarjeta. Si el cliente elige tarjeta, se le manda por correo un enlace de pago seguro. Si elige contra reembolso, paga al repartidor.
+- En las páginas de comprar se puede pagar con tarjeta o PayPal: el botón "Pagar ahora" lleva a la página segura de PayPal con la prenda, la talla, la cantidad y el precio ya puestos. Al terminar vuelve a `paginas/PagoHecho.html`. La tarjeta se escribe en PayPal, nunca en esta web.
+- Si el cliente elige contra reembolso, el pedido llega por FormSubmit y paga al repartidor.
 - En el pedido solo salen las tallas de la prenda elegida (XS-XL para camisetas y sudaderas, 36-44 para pantalones). Lo hace el CSS con `:has()`.
 
 ## Carpetas

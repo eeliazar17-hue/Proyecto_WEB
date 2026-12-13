@@ -600,6 +600,16 @@ form:has(input[value="Punto de entrega"]:checked) .solo-punto { display: block; 
 form:has(input[value="Tarjeta"]:checked) .solo-tarjeta { display: block; }
 form:has(input[value="Contra reembolso"]:checked) .solo-reembolso { display: block; }
 
+/* en comprar: se ve el formulario de paypal o el de contra reembolso */
+.compra {
+    flex: 2;
+    min-width: 300px;
+}
+
+.form-reembolso { display: none; }
+.compra:has(#pago-reembolso:checked) .form-paypal { display: none; }
+.compra:has(#pago-reembolso:checked) .form-reembolso { display: block; }
+
 .boton-grande {
     width: 100%;
     padding: 16px;

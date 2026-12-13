@@ -37,7 +37,7 @@
 
         <div class="titulo-pagina">
             <h2>Comprar</h2>
-            <p>Elige tu talla, cómo quieres recibirlo y cómo vas a pagar.</p>
+            <p>Elige cómo quieres pagar, tu talla y cuántas quieres.</p>
         </div>
 
         <div class="pedido">
@@ -51,122 +51,192 @@
                 <a href="../Catalogo.html">← Elegir otra prenda</a>
             </div>
 
-            <!-- formulario de compra, llega al correo de la tienda -->
-            <form action="https://formsubmit.co/enriquesoguez@gmail.com" method="POST">
+            <div class="compra">
 
-                <!-- cosas que pide formsubmit -->
-                <input type="hidden" name="_subject" value="Nuevo pedido en la web de Deakachi">
-                <input type="hidden" name="_next" value="https://eeliazar17-hue.github.io/Proyecto_WEB/paginas/PedidoRecibido.html">
-                <input type="hidden" name="_captcha" value="false">
-                <input type="hidden" name="_template" value="table">
-                <input type="text" name="_honey" class="oculto" tabindex="-1" autocomplete="off">
-
-                <!-- la prenda ya va puesta -->
-                <input type="hidden" name="Prenda" value="Camiseta manga larga blanca con paneles - 24,99 €">
-
-                <p class="estado"></p>
-
-                <div class="fila">
-                    <div class="campo">
-                        <label>Talla *</label>
-                        <div class="opciones">
-                            <label><input type="radio" name="Talla" value="XS" required> XS</label>
-                            <label><input type="radio" name="Talla" value="S"> S</label>
-                            <label><input type="radio" name="Talla" value="M"> M</label>
-                            <label><input type="radio" name="Talla" value="L"> L</label>
-                            <label><input type="radio" name="Talla" value="XL"> XL</label>
-                        </div>
-                    </div>
-
-                    <div class="campo">
-                        <label for="cantidad">Cantidad *</label>
-                        <input type="number" id="cantidad" name="Cantidad" value="1" min="1" max="5" required>
-                    </div>
-                </div>
-
-                <div class="campo">
-                    <label for="nombre">Nombre y apellidos *</label>
-                    <input type="text" id="nombre" name="Nombre" placeholder="Ej: Laura Gómez" pattern="[A-Za-zÁÉÍÓÚÀÈÒÏÜÑÇáéíóúàèòïüñç' \-]{3,50}" title="Solo letras y espacios, mínimo 3" required>
-                </div>
-
-                <div class="fila">
-                    <div class="campo">
-                        <label for="email">Correo electrónico *</label>
-                        <input type="email" id="email" name="email" placeholder="tucorreo@gmail.com" pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}" title="Escribe un correo válido, por ejemplo nombre@gmail.com" required>
-                    </div>
-
-                    <div class="campo">
-                        <label for="telefono">Teléfono *</label>
-                        <input type="tel" id="telefono" name="Teléfono" placeholder="612 345 678" pattern="(\+34 ?)?[6789]( ?[0-9]){8}" title="Un teléfono de 9 números, por ejemplo 612 345 678" required>
-                    </div>
-                </div>
-
-                <!-- como lo quieres recibir -->
+                <!-- forma de pago: cambia el formulario que se ve (lo hace el css) -->
                 <div class="pestanas">
-                    <label class="pestana"><input type="radio" name="Entrega" value="Envío a domicilio" checked> 📦<br>Envío a domicilio · 2-4 días</label>
-                    <label class="pestana"><input type="radio" name="Entrega" value="Punto de entrega"> 📍<br>Punto de entrega · 2-4 días</label>
+                    <label class="pestana"><input type="radio" name="metodo" id="pago-tarjeta" checked> 💳<br>Tarjeta o PayPal</label>
+                    <label class="pestana"><input type="radio" name="metodo" id="pago-reembolso"> 💶<br>Contra reembolso</label>
                 </div>
 
-                <!-- resumen: enviar a, envio y pago -->
-                <div class="resumen">
+                <!-- 1. pagar con tarjeta o paypal: se paga en la web de paypal -->
+                <form action="https://www.paypal.com/cgi-bin/webscr" method="post" class="form-paypal">
 
-                    <div class="linea">
-                        <p class="linea-titulo">Enviar a</p>
-                        <div class="linea-contenido">
-                            <label for="direccion" class="solo-domicilio">Dirección *</label>
-                            <label for="direccion" class="solo-punto">Punto de entrega *</label>
-                            <input type="text" id="direccion" name="Dirección" minlength="5" maxlength="100" required>
-                            <small class="solo-domicilio">Calle, número, piso y puerta.</small>
-                            <small class="solo-punto">Ej: oficina de Correos de la calle Mayor. Si no conoces ninguno, pon tu calle y te decimos el más cercano.</small>
+                    <input type="hidden" name="cmd" value="_xclick">
+                    <input type="hidden" name="business" value="enriquesoguez@gmail.com">
+                    <input type="hidden" name="item_name" value="Camiseta manga larga blanca con paneles">
+                    <input type="hidden" name="amount" value="24.99">
+                    <input type="hidden" name="currency_code" value="EUR">
+                    <input type="hidden" name="shipping" value="3.99">
+                    <input type="hidden" name="shipping2" value="0">
+                    <input type="hidden" name="no_shipping" value="2">
+                    <input type="hidden" name="lc" value="ES">
+                    <input type="hidden" name="charset" value="utf-8">
+                    <input type="hidden" name="return" value="https://eeliazar17-hue.github.io/Proyecto_WEB/paginas/PagoHecho.html">
+                    <input type="hidden" name="cancel_return" value="https://eeliazar17-hue.github.io/Proyecto_WEB/paginas/Catalogo.html">
+                    <input type="hidden" name="on0" value="Talla">
 
-                            <div class="fila">
-                                <div class="campo">
-                                    <label for="cp">Código postal *</label>
-                                    <input type="text" id="cp" name="CP" placeholder="28013" inputmode="numeric" pattern="[0-5][0-9]{4}" title="5 números, por ejemplo 28013" required>
-                                </div>
+                    <p class="estado"></p>
 
-                                <div class="campo">
-                                    <label for="ciudad">Ciudad *</label>
-                                    <input type="text" id="ciudad" name="Ciudad" placeholder="Madrid" pattern="[A-Za-zÁÉÍÓÚÀÈÒÏÜÑÇáéíóúàèòïüñç' \-]{2,50}" title="Solo letras" required>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="linea">
-                        <p class="linea-titulo">Envío</p>
-                        <div class="linea-contenido">
-                            <p>3,99 € · <strong>Gratis</strong> a partir de 50 €</p>
-                            <small>Entrega en 2-4 días laborables</small>
-                        </div>
-                    </div>
-
-                    <div class="linea">
-                        <p class="linea-titulo">Pago</p>
-                        <div class="linea-contenido">
+                    <div class="fila">
+                        <div class="campo">
+                            <label>Talla *</label>
                             <div class="opciones">
-                                <label><input type="radio" name="Pago" value="Tarjeta" required> 💳 Tarjeta</label>
-                                <label><input type="radio" name="Pago" value="Contra reembolso"> 💶 Contra reembolso</label>
+                                <label><input type="radio" name="os0" value="XS" required> XS</label>
+                                <label><input type="radio" name="os0" value="S"> S</label>
+                                <label><input type="radio" name="os0" value="M"> M</label>
+                                <label><input type="radio" name="os0" value="L"> L</label>
+                                <label><input type="radio" name="os0" value="XL"> XL</label>
                             </div>
-                            <small class="solo-tarjeta">Al confirmar el pedido te mandamos al correo un enlace de pago seguro. Aquí no tienes que escribir la tarjeta.</small>
-                            <small class="solo-reembolso">Pagas al repartidor (o en el punto de entrega) cuando recibes el pedido.</small>
+                        </div>
+
+                        <div class="campo">
+                            <label for="cantidad-paypal">Cantidad *</label>
+                            <input type="number" id="cantidad-paypal" name="quantity" value="1" min="1" max="5" required>
                         </div>
                     </div>
 
-                </div>
+                    <div class="resumen">
+                        <div class="linea">
+                            <p class="linea-titulo">Enviar a</p>
+                            <div class="linea-contenido">
+                                <p>Tu dirección te la pide PayPal al pagar.</p>
+                            </div>
+                        </div>
+                        <div class="linea">
+                            <p class="linea-titulo">Envío</p>
+                            <div class="linea-contenido">
+                                <p>3,99 €</p>
+                                <small>Entrega en 2-4 días laborables</small>
+                            </div>
+                        </div>
+                        <div class="linea">
+                            <p class="linea-titulo">Pago</p>
+                            <div class="linea-contenido">
+                                <p>💳 Tarjeta o cuenta de PayPal</p>
+                                <small>Te llevamos a la página segura de PayPal. Allí puedes pagar con tarjeta sin crearte una cuenta. Nosotros nunca vemos tu tarjeta.</small>
+                            </div>
+                        </div>
+                    </div>
 
-                <div class="campo">
-                    <label for="comentarios">Comentarios</label>
-                    <textarea id="comentarios" name="Comentarios" rows="3" placeholder="Otras prendas que quieras, con su talla, o algo que tenga que saber el repartidor..."></textarea>
-                </div>
+                    <input type="submit" value="Pagar ahora" class="boton boton-grande">
 
-                <div class="campo">
-                    <label class="check"><input type="checkbox" name="Privacidad" value="Sí" required> Acepto que Deakachi use mis datos solo para gestionar este pedido *</label>
-                </div>
+                </form>
 
-                <input type="submit" value="Confirmar pedido" class="boton boton-grande">
+                <!-- 2. contra reembolso: el pedido llega al correo de la tienda -->
+                <form action="https://formsubmit.co/enriquesoguez@gmail.com" method="POST" class="form-reembolso">
 
-            </form>
+                    <!-- cosas que pide formsubmit -->
+                    <input type="hidden" name="_subject" value="Nuevo pedido en la web de Deakachi">
+                    <input type="hidden" name="_next" value="https://eeliazar17-hue.github.io/Proyecto_WEB/paginas/PedidoRecibido.html">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="text" name="_honey" class="oculto" tabindex="-1" autocomplete="off">
+
+                    <!-- la prenda y el pago ya van puestos -->
+                    <input type="hidden" name="Prenda" value="Camiseta manga larga blanca con paneles - 24,99 €">
+                    <input type="hidden" name="Pago" value="Contra reembolso">
+
+                    <p class="estado"></p>
+
+                    <div class="fila">
+                        <div class="campo">
+                            <label>Talla *</label>
+                            <div class="opciones">
+                                <label><input type="radio" name="Talla" value="XS" required> XS</label>
+                                <label><input type="radio" name="Talla" value="S"> S</label>
+                                <label><input type="radio" name="Talla" value="M"> M</label>
+                                <label><input type="radio" name="Talla" value="L"> L</label>
+                                <label><input type="radio" name="Talla" value="XL"> XL</label>
+                            </div>
+                        </div>
+
+                        <div class="campo">
+                            <label for="cantidad">Cantidad *</label>
+                            <input type="number" id="cantidad" name="Cantidad" value="1" min="1" max="5" required>
+                        </div>
+                    </div>
+
+                    <div class="campo">
+                        <label for="nombre">Nombre y apellidos *</label>
+                        <input type="text" id="nombre" name="Nombre" placeholder="Ej: Laura Gómez" pattern="[A-Za-zÁÉÍÓÚÀÈÒÏÜÑÇáéíóúàèòïüñç' \-]{3,50}" title="Solo letras y espacios, mínimo 3" required>
+                    </div>
+
+                    <div class="fila">
+                        <div class="campo">
+                            <label for="email">Correo electrónico *</label>
+                            <input type="email" id="email" name="email" placeholder="tucorreo@gmail.com" pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}" title="Escribe un correo válido, por ejemplo nombre@gmail.com" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="telefono">Teléfono *</label>
+                            <input type="tel" id="telefono" name="Teléfono" placeholder="612 345 678" pattern="(\+34 ?)?[6789]( ?[0-9]){8}" title="Un teléfono de 9 números, por ejemplo 612 345 678" required>
+                        </div>
+                    </div>
+
+                    <!-- como lo quieres recibir -->
+                    <div class="pestanas">
+                        <label class="pestana"><input type="radio" name="Entrega" value="Envío a domicilio" checked> 📦<br>Envío a domicilio · 2-4 días</label>
+                        <label class="pestana"><input type="radio" name="Entrega" value="Punto de entrega"> 📍<br>Punto de entrega · 2-4 días</label>
+                    </div>
+
+                    <div class="resumen">
+
+                        <div class="linea">
+                            <p class="linea-titulo">Enviar a</p>
+                            <div class="linea-contenido">
+                                <label for="direccion" class="solo-domicilio">Dirección *</label>
+                                <label for="direccion" class="solo-punto">Punto de entrega *</label>
+                                <input type="text" id="direccion" name="Dirección" minlength="5" maxlength="100" required>
+                                <small class="solo-domicilio">Calle, número, piso y puerta.</small>
+                                <small class="solo-punto">Ej: oficina de Correos de la calle Mayor. Si no conoces ninguno, pon tu calle y te decimos el más cercano.</small>
+
+                                <div class="fila">
+                                    <div class="campo">
+                                        <label for="cp">Código postal *</label>
+                                        <input type="text" id="cp" name="CP" placeholder="28013" inputmode="numeric" pattern="[0-5][0-9]{4}" title="5 números, por ejemplo 28013" required>
+                                    </div>
+
+                                    <div class="campo">
+                                        <label for="ciudad">Ciudad *</label>
+                                        <input type="text" id="ciudad" name="Ciudad" placeholder="Madrid" pattern="[A-Za-zÁÉÍÓÚÀÈÒÏÜÑÇáéíóúàèòïüñç' \-]{2,50}" title="Solo letras" required>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="linea">
+                            <p class="linea-titulo">Envío</p>
+                            <div class="linea-contenido">
+                                <p>3,99 € · <strong>Gratis</strong> a partir de 50 €</p>
+                                <small>Entrega en 2-4 días laborables</small>
+                            </div>
+                        </div>
+
+                        <div class="linea">
+                            <p class="linea-titulo">Pago</p>
+                            <div class="linea-contenido">
+                                <p>💶 Contra reembolso</p>
+                                <small>Pagas al repartidor (o en el punto de entrega) cuando recibes el pedido.</small>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="campo">
+                        <label for="comentarios">Comentarios</label>
+                        <textarea id="comentarios" name="Comentarios" rows="3" placeholder="Otras prendas que quieras, con su talla, o algo que tenga que saber el repartidor..."></textarea>
+                    </div>
+
+                    <div class="campo">
+                        <label class="check"><input type="checkbox" name="Privacidad" value="Sí" required> Acepto que Deakachi use mis datos solo para gestionar este pedido *</label>
+                    </div>
+
+                    <input type="submit" value="Confirmar pedido" class="boton boton-grande">
+
+                </form>
+
+            </div>
 
         </div>
 
