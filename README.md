@@ -6,7 +6,7 @@ Está hecha solo con HTML y CSS, sin JavaScript ni librerías.
 
 ## Páginas
 
-- **Inicio** (`index.html`): la portada, qué es la tienda, cómo hacer un pedido y lo más vendido.
+- **Inicio** (`index.html`): la portada, qué es la tienda, cómo hacer un pedido, lo más vendido y un vídeo corto sobre cómo llevar ropa ancha.
 - **Catálogo** (`paginas/Catalogo.html`): las 37 prendas en tarjetas, separadas en camisetas, sudaderas y pantalones. Hay 2 destacadas y todas tienen botón de comprar.
 - **Sudadera Stellar** (`paginas/Sudadera.html`): ficha de la primera prenda destacada, con tabla de tallas, vídeo y enlaces.
 - **Jeans baggy** (`paginas/Vaqueros.html`): ficha de la segunda prenda destacada.
@@ -45,6 +45,8 @@ Los formularios de contacto y de pedido mandan lo que escribe el cliente al corr
 - Botón redondo para volver arriba.
 - En los formularios sale un mensaje en rojo o en verde según si está todo bien o no, y el botón de enviar se pone gris si falta algo.
 - Las filas de las tablas cambian de color al pasar el ratón.
+- Transiciones suaves: las tarjetas se hacen un poco más grandes, las cajas del inicio y el botón de volver arriba suben un poco, y los botones cambian de color poco a poco.
+- El botón de la portada aparece despacio al cargar la página.
 
 ## Ver la web
 

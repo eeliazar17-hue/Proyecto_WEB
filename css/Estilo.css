@@ -1,4 +1,8 @@
 /* general */
+html {
+    scroll-behavior: smooth;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -18,6 +22,7 @@ h1, h2, h3 {
 
 a {
     color: #ff6b2c;
+    transition: color 0.3s;
 }
 a:hover {
     color: #c94a12;
@@ -85,6 +90,7 @@ header {
     font-weight: bold;
     padding: 10px 15px;
     border-radius: 5px;
+    transition: background-color 0.3s;
 }
 
 .menu a:hover {
@@ -128,6 +134,18 @@ main {
     position: relative;
 }
 
+/* el boton de la portada aparece despacio al entrar */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
 .portada img {
     width: 100%;
     display: block;
@@ -140,6 +158,7 @@ main {
     right: 0;
     bottom: 6%;
     text-align: center;
+    animation: aparecer 1s ease-out;
 }
 
 .portada .boton {
@@ -167,6 +186,7 @@ main {
     font-weight: bold;
     text-decoration: none;
     cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
 }
 
 .boton:hover {
@@ -177,6 +197,7 @@ main {
 .boton:active {
     background-color: #c94a12;
     color: white;
+    transform: scale(0.97);
 }
 
 /* boton negro para lo que no es comprar */
@@ -221,11 +242,14 @@ main {
     border-radius: 10px;
     border-bottom: 5px solid #ff6b2c;
     text-decoration: none;
+    transition: background-color 0.3s, transform 0.3s;
 }
 
+/* sube un poco al pasar el raton */
 .caja:hover {
     color: white;
     background-color: #333;
+    transform: translateY(-4px);
 }
 
 .caja:active {
@@ -256,9 +280,12 @@ main {
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
     display: flex;
     flex-direction: column;
+    transition: transform 0.3s, box-shadow 0.3s;
 }
 
+/* la tarjeta se hace un poco mas grande */
 .tarjeta:hover {
+    transform: scale(1.03);
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
 }
 
@@ -357,6 +384,7 @@ del {
     color: #1e1e1e;
     font-weight: bold;
     text-decoration: none;
+    transition: background-color 0.3s, color 0.3s;
 }
 
 .indice a:hover {
@@ -442,6 +470,7 @@ th, td {
 
 tbody tr {
     border-bottom: 1px solid #ddd;
+    transition: background-color 0.2s;
 }
 
 tbody tr:nth-child(even) {
@@ -458,6 +487,12 @@ tfoot {
     font-size: 14px;
     font-weight: bold;
 }
+
+/* video del inicio */
+.video {
+    text-align: center;
+}
+.video p { margin-bottom: 15px; }
 
 iframe {
     width: 100%;
@@ -658,6 +693,7 @@ label {
 }
 
 input[type="text"], input[type="email"], input[type="tel"], input[type="date"], input[type="number"], select, textarea {
+    transition: border-color 0.3s, box-shadow 0.3s;
     width: 100%;
     padding: 10px;
     border: 2px solid #ccc;
@@ -710,6 +746,10 @@ input:invalid, select:invalid, textarea:invalid {
 
 input[type="checkbox"]:invalid {
     outline: 2px solid #d93a3a;
+}
+
+form {
+    transition: border-color 0.4s;
 }
 
 form:invalid {
@@ -771,11 +811,14 @@ form:invalid input[type="submit"] {
     text-decoration: none;
     border-radius: 50%;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s, transform 0.3s;
 }
 
+/* se mueve un poco hacia arriba */
 .subir:hover {
     background-color: #1e1e1e;
     color: white;
+    transform: translateY(-5px);
 }
 
 .subir:active {
