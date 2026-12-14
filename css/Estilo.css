@@ -302,6 +302,7 @@ main {
 #foto6:checked ~ .flechas .a6 {
          display: block;
 
+         
 }
 .flecha:hover {
     background-color: white;
