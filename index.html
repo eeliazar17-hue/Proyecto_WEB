@@ -9,7 +9,7 @@
  </head>
 <body>
            <div class="anuncio">
-       <p>ENVÍO GRATIS A PARTIR DE 50 € &nbsp;&nbsp;|&nbsp;&nbsp; NUEVA COLECCIÓN DE INVIERNO &nbsp;&nbsp;|&nbsp;&nbsp; DEVOLUCIONES GRATIS DURANTE 30 DÍAS</p>
+       <p>ENVÍO GRATIS A PARTIR DE 50 € <span class="separador">|</span> NUEVA COLECCIÓN DE INVIERNO <span class="separador">|</span> DEVOLUCIONES GRATIS DURANTE 30 DÍAS</p>
       </div>
 
 
@@ -23,62 +23,45 @@
               <ul class="menu">
                  <li><a href="index.html" class="activo">Inicio</a></li>
                   <li><a href="paginas/Catalogo.html">Catálogo</a></li>
-                <li class="desplegable">
-                    <a href="#">Destacados ▾</a>
-                    <ul class="submenu">
-
-                     <li><a href="paginas/Sudadera.html">Sudadera Stellar</a></li>
-                        <li><a href="paginas/Vaqueros.html">Jeans baggy</a></li>
-                   </ul>
-                  </li>
                      <li><a href="paginas/Contacto.html">Contacto</a></li>
               </ul>
           </nav>
       </header>
 
-      <!-- carrusel de la portada, sin javascript: el radio marcado dice que foto va en el centro -->
+      <!-- carrusel de la portada: las fotos pasan solas y tambien con las flechas -->
 
 	 <section class="carrusel">
-        <input type="radio" name="carrusel" id="foto1" checked>
-        <input type="radio" name="carrusel" id="foto2">
-          <input type="radio" name="carrusel" id="foto3">
-          <input type="radio" name="carrusel" id="foto4">
-          <input type="radio" name="carrusel" id="foto5">
-        <input type="radio" name="carrusel" id="foto6">
-        <!-- las fotos, al pinchar una se pone en el centro -->
-        <div class="pista">
-              <label for="foto1" class="foto f1"><img src="img/carrusel/pantalon-jogger-rosa.jpg" alt="Pantalón jogger ancho rosa"></label>
-             <label for="foto2" class="foto f2"><img src="img/carrusel/pantalon-camuflaje.jpg" alt="Pantalón barrel camuflaje"></label>
-               <label for="foto3" class="foto f3"><img src="img/carrusel/sudadera-stellar.jpg" alt="Sudadera con capucha Stellar azul marino"></label>
-             <label for="foto4" class="foto f4"><img src="img/carrusel/chaqueta-negra.jpg" alt="Chaqueta acolchada negra con capucha"></label>
-            <label for="foto5" class="foto f5"><img src="img/carrusel/camiseta-spiderman-gris.jpg" alt="Camiseta oversize Spider-Man gris lavado"></label>
-            <label for="foto6" class="foto f6"><img src="img/carrusel/camiseta-spiderman-roja.jpg" alt="Camiseta oversize Spider-Man roja"></label>
+          <!-- las letras grandes de detras -->
+          <div class="fondo-dk">DK</div>
+        <!-- radios escondidos para las flechas -->
+        <input type="radio" name="carrusel" id="pos0" checked>
+        <input type="radio" name="carrusel" id="pos1">
+        <input type="radio" name="carrusel" id="pos2">
+        <input type="radio" name="carrusel" id="pos3">
+        <input type="radio" name="carrusel" id="pos4">
+        <input type="radio" name="carrusel" id="pos5">
+        <div class="fotos">
+            <div class="foto"><img src="img/carrusel/pantalon-jogger-rosa.jpg" alt="Pantalón jogger ancho rosa"></div>
+           <div class="foto"><img src="img/carrusel/pantalon-camuflaje.jpg" alt="Pantalón barrel camuflaje"></div>
+             <div class="foto"><img src="img/carrusel/sudadera-stellar.jpg" alt="Sudadera con capucha Stellar azul marino"></div>
+           <div class="foto"><img src="img/carrusel/chaqueta-negra.jpg" alt="Chaqueta acolchada negra con capucha"></div>
+          <div class="foto"><img src="img/carrusel/camiseta-spiderman-gris.jpg" alt="Camiseta oversize Spider-Man gris lavado"></div>
+          <div class="foto"><img src="img/carrusel/camiseta-spiderman-roja.jpg" alt="Camiseta oversize Spider-Man roja"></div>
         </div>
-        <!-- flechas: hay dos por cada foto y solo se ven las de la que esta en el centro -->
+        <!-- flechas -->
         <div class="flechas">
-             <label for="foto6" class="flecha izq a1">&#8249;</label>
-            <label for="foto2" class="flecha der a1">&#8250;</label>
-
-             <label for="foto1" class="flecha izq a2">&#8249;</label>
-            <label for="foto3" class="flecha der a2">&#8250;</label>
-             <label for="foto2" class="flecha izq a3">&#8249;</label>
-
-            <label for="foto4" class="flecha der a3">&#8250;</label>
-           <label for="foto3" class="flecha izq a4">&#8249;</label>
-               <label for="foto5" class="flecha der a4">&#8250;</label>
-            <label for="foto4" class="flecha izq a5">&#8249;</label>
-            <label for="foto6" class="flecha der a5">&#8250;</label>
-            <label for="foto5" class="flecha izq a6">&#8249;</label>
-             <label for="foto1" class="flecha der a6">&#8250;</label>
-        </div>
-      <!-- puntos de abajo -->
-         <div class="puntos">
-            <label for="foto1" class="p1"></label>
-                <label for="foto2" class="p2"></label>
-          <label for="foto3" class="p3"></label>
-             <label for="foto4" class="p4"></label>
-          <label for="foto5" class="p5"></label>
-            <label for="foto6" class="p6"></label>
+             <label for="pos5" class="flecha izq a0">‹</label>
+            <label for="pos1" class="flecha der a0">›</label>
+             <label for="pos0" class="flecha izq a1">‹</label>
+            <label for="pos2" class="flecha der a1">›</label>
+             <label for="pos1" class="flecha izq a2">‹</label>
+            <label for="pos3" class="flecha der a2">›</label>
+             <label for="pos2" class="flecha izq a3">‹</label>
+            <label for="pos4" class="flecha der a3">›</label>
+             <label for="pos3" class="flecha izq a4">‹</label>
+            <label for="pos5" class="flecha der a4">›</label>
+             <label for="pos4" class="flecha izq a5">‹</label>
+            <label for="pos0" class="flecha der a5">›</label>
         </div>
       </section>
 
@@ -89,9 +72,8 @@
 
         <section class="bloque">
 	          <h2>¿Qué es Deakachi?</h2>
-            <p>Deakachi es una tienda de ropa streetwear. Vendemos camisetas, sudaderas y pantalones anchos, de esos que son cómodos y encima quedan bien. En la web tienes todo lo que hay ahora en la tienda, con el precio de cada prenda y la nota que le han puesto los clientes.</p>
-	           <br>
-           <h3>Cómo hacer un pedido</h3>
+            <p>Deakachi es una tienda de ropa streetwear. Vendemos camisetas, sudaderas y pantalones anchos, de esos que son cómodos y encima quedan bien, y también zapatillas, botas y accesorios. En la web tienes todo lo que hay ahora en la tienda, con el precio de cada prenda y la nota que le han puesto los clientes.</p>
+           <h3 class="con-espacio">Cómo hacer un pedido</h3>
            <ol>
                  <li>Busca la prenda en el <a href="paginas/Catalogo.html">catálogo</a> y dale a "Comprar".</li>
                 <li>Elige la talla, rellena tus datos y envía el pedido.</li>
@@ -151,6 +133,57 @@
                      </div>
                 </div>
 
+                <div class="tarjeta destacada">
+                   <span class="etiqueta">★ Destacado</span>
+                   <img src="https://static.bershka.net/assets/public/e91c/c68c/1c014c498dff/95f92ecf81f4/01086222810-a4o/01086222810-a4o.jpg?ts=1771592599809&w=750" alt="Camiseta oversize Spider-Man gris lavado">
+                      <h4>Camiseta oversize Spider-Man gris lavado</h4>
+                      <p class="tipo">Camiseta manga corta</p>
+                    <p class="estrellas">★★★★★</p>
+                    <p class="precio">19,99 €</p>
+
+                  <a href="paginas/comprar/camiseta-oversize-spider-man-gris-lavado.html" class="boton">Comprar</a>
+                </div>
+
+                  <div class="tarjeta destacada">
+                      <span class="etiqueta">★ Destacado</span>
+                      <img src="https://static.pullandbear.net/assets/public/d049/7a51/780a40a39aea/fb3ea68d8d08/07720519427-A6M/07720519427-A6M.jpg?ts=1785767681843&amp;w=307&amp;f=auto" alt="Chaqueta vaquera azul claro con capucha">
+                     <h4>Chaqueta vaquera azul claro con capucha</h4>
+                    <p class="tipo">Chaqueta</p>
+                     <p class="estrellas">★★★★★</p>
+                       <p class="precio">35,99 €</p>
+                     <a href="paginas/comprar/chaqueta-vaquera-azul-claro-con-capucha.html" class="boton">Comprar</a>
+                  </div>
+
+                  <div class="tarjeta destacada">
+                    <span class="etiqueta">★ Destacado</span>
+                    <img src="https://static.pullandbear.net/assets/public/9f93/9ae7/ba694c0b9410/0ad4cb3b06c9/07670500800-A6M/07670500800-A6M.jpg?ts=1780587412363&w=750&f=auto" alt="Pantalón jogger recto negro">
+                 <h4>Pantalón jogger recto negro</h4>
+                  <p class="tipo">Pantalón de chándal</p>
+                    <p class="estrellas">★★★★★</p>
+                    <p class="precio">22,99 €</p>
+                  <a href="paginas/comprar/pantalon-jogger-recto-negro.html" class="boton">Comprar</a>
+                 </div>
+
+                  <div class="tarjeta destacada">
+                    <span class="etiqueta">★ Destacado</span>
+                    <img src="img/calzado/adidas-samba-og-negras.jpg" alt="Adidas Samba OG negras">
+                   <h4>Adidas Samba OG negras</h4>
+                  <p class="tipo">Zapatillas</p>
+                   <p class="estrellas">★★★★★</p>
+                     <p class="precio">59,99 €</p>
+                   <a href="paginas/comprar/adidas-samba-og-negras.html" class="boton">Comprar</a>
+                  </div>
+
+                  <div class="tarjeta destacada">
+                    <span class="etiqueta">★ Destacado</span>
+                    <img src="img/calzado/nike-air-force-1-07-blancas.jpg" alt="Nike Air Force 1 '07 blancas">
+                   <h4>Nike Air Force 1 '07 blancas</h4>
+                  <p class="tipo">Zapatillas</p>
+                   <p class="estrellas">★★★★★</p>
+                     <p class="precio">119,99 €</p>
+                   <a href="paginas/comprar/nike-air-force-1-07-blancas.html" class="boton">Comprar</a>
+                  </div>
+
               </div>
        </section>
 
@@ -159,7 +192,7 @@
             <h2>Cómo llevar ropa ancha</h2>
           <p>¿No sabes cómo llevar una camiseta oversize sin que parezca que te queda grande? En este vídeo de 5 minutos lo explican: qué talla coger y con qué combinarla.</p>
 
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/wFtE46JbVyE" title="Vídeo: cómo vestir camisetas oversize (moda hombre)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <iframe src="https://www.youtube.com/embed/wFtE46JbVyE" title="Vídeo: cómo vestir camisetas oversize (moda hombre)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
               <p><a href="https://www.youtube.com/watch?v=wFtE46JbVyE" target="_blank">Verlo en YouTube</a></p>
         </section>
             </main>

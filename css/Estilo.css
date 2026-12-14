@@ -47,6 +47,11 @@ html {
     padding: 6px 10px;
      text-align: center;
 }
+ /* separa los avisos de la barra */
+.anuncio .separador {
+    margin: 0 10px;
+ }
+
 /* cabecera y menu */
 header {
    background-color: #0f1f3a;
@@ -121,21 +126,7 @@ header {
    border-bottom: 3px solid #7fa8e0;
 }
 
- .submenu {
- display: none;
-    position: absolute;
-    top: 100%;
-         left: 0;
-    list-style: none;
 
-  background-color: #0f1f3a;
-    min-width: 200px;
-     padding: 5px;
-   border-radius: 0 0 5px 5px;
-}
-.desplegable:hover .submenu {
-    display: block;
-  }
 
 
 
@@ -145,7 +136,7 @@ main {
       padding: 30px 20px;
 
 }
-  /* carrusel de la portada (solo css, con radios) */
+  /* carrusel de la portada: solo css, las fotos van pasando solas */
 
  .carrusel {
      position: relative;
@@ -155,24 +146,35 @@ main {
      overflow: hidden;
     background-color: #f4f4f6;
 
-    z-index: 0; /* asi las fotos y flechas no se ponen encima de la cabecera */
+    z-index: 0; /* asi las fotos no se ponen encima de la cabecera */
   }
 
-/* los radios no se ven, se marcan con los label */
-
-
-   .carrusel input {
-    display: none;
+/* DK enorme detras de las fotos */
+ .fondo-dk {
+    position: absolute;
+      top: 0;
+   left: 0;
+    width: 100%;
+     height: 100%;
+    display: flex;
+  align-items: center;
+     justify-content: center;
+    font-family: "Arial Black", Arial, sans-serif;
+      font-weight: 900;
+   font-size: 400px;
+    letter-spacing: -15px;
+     color: black;
+    z-index: 0;
 }
+
  .foto {
       position: absolute;
      top: 50%;
   left: 50%;
 	  width: 300px;
-      aspect-ratio: 750 / 962;
-	transform: translate(-50%, -50%);
-    transition: transform 0.8s, opacity 0.8s;
-    cursor: pointer;
+      height: 385px;
+    z-index: 1;
+     animation: girar 21s ease-in-out infinite;
  }
 
 .foto img {
@@ -181,86 +183,66 @@ main {
       object-fit: cover;
   display: block;
 }
-/* la foto elegida va en el centro y grande */
 
- #foto1:checked ~ .pista .f1,
-  #foto2:checked ~ .pista .f2,
- #foto3:checked ~ .pista .f3,
-#foto4:checked ~ .pista .f4,
-#foto5:checked ~ .pista .f5,
-#foto6:checked ~ .pista .f6 {
-    transform: translate(-50%, -50%);
-    opacity: 1;
-  z-index: 10;
- }
-  /* la siguiente, a la derecha */
+/* cada foto empieza en un sitio distinto */
+.carrusel input { display: none; }
 
-  #foto1:checked ~ .pista .f2,
-  #foto2:checked ~ .pista .f3,
-#foto3:checked ~ .pista .f4,
-  #foto4:checked ~ .pista .f5,
- #foto5:checked ~ .pista .f6,
-#foto6:checked ~ .pista .f1 {
-    transform: translate(-50%, -50%) translateX(87%) scale(0.8);
-	opacity: 0.7;
-  z-index: 9;
+/* caja con las fotos, encima de las letras DK */
+ .fotos {
+    position: absolute;
+     top: 0;
+   left: 0;
+    width: 100%;
+     height: 100%;
+   z-index: 1;
 }
 
+/* al empezar (sin tocar flechas) */
+#pos0:checked ~ .fotos .foto:nth-child(2) { animation-delay: -17.5s; }
+#pos0:checked ~ .fotos .foto:nth-child(3) { animation-delay: -14s; }
+#pos0:checked ~ .fotos .foto:nth-child(4) { animation-delay: -10.5s; }
+#pos0:checked ~ .fotos .foto:nth-child(5) { animation-delay: -7s; }
+#pos0:checked ~ .fotos .foto:nth-child(6) { animation-delay: -3.5s; }
 
+/* adelantado 1 foto */
+#pos1:checked ~ .fotos .foto:nth-child(1) { animation-delay: -3.5s; }
+#pos1:checked ~ .fotos .foto:nth-child(2) { animation-delay: 0s; }
+#pos1:checked ~ .fotos .foto:nth-child(3) { animation-delay: -17.5s; }
+#pos1:checked ~ .fotos .foto:nth-child(4) { animation-delay: -14s; }
+#pos1:checked ~ .fotos .foto:nth-child(5) { animation-delay: -10.5s; }
+#pos1:checked ~ .fotos .foto:nth-child(6) { animation-delay: -7s; }
 
-/* dos a la derecha */
-  #foto1:checked ~ .pista .f3,
- #foto2:checked ~ .pista .f4,
- #foto3:checked ~ .pista .f5,
-#foto4:checked ~ .pista .f6,
-#foto5:checked ~ .pista .f1,
+/* adelantado 2 fotos */
+#pos2:checked ~ .fotos .foto:nth-child(1) { animation-delay: -7s; }
+#pos2:checked ~ .fotos .foto:nth-child(2) { animation-delay: -3.5s; }
+#pos2:checked ~ .fotos .foto:nth-child(3) { animation-delay: 0s; }
+#pos2:checked ~ .fotos .foto:nth-child(4) { animation-delay: -17.5s; }
+#pos2:checked ~ .fotos .foto:nth-child(5) { animation-delay: -14s; }
+#pos2:checked ~ .fotos .foto:nth-child(6) { animation-delay: -10.5s; }
 
- #foto6:checked ~ .pista .f2 {
-  transform: translate(-50%, -50%) translateX(174%) scale(0.65);
-	opacity: 0.4;
+/* adelantado 3 fotos */
+#pos3:checked ~ .fotos .foto:nth-child(1) { animation-delay: -10.5s; }
+#pos3:checked ~ .fotos .foto:nth-child(2) { animation-delay: -7s; }
+#pos3:checked ~ .fotos .foto:nth-child(3) { animation-delay: -3.5s; }
+#pos3:checked ~ .fotos .foto:nth-child(4) { animation-delay: 0s; }
+#pos3:checked ~ .fotos .foto:nth-child(5) { animation-delay: -17.5s; }
+#pos3:checked ~ .fotos .foto:nth-child(6) { animation-delay: -14s; }
 
-	 z-index: 8;
-    }
-  /* la de enfrente no se ve */
-#foto1:checked ~ .pista .f4,
-  #foto2:checked ~ .pista .f5,
-#foto3:checked ~ .pista .f6,
- #foto4:checked ~ .pista .f1,
- #foto5:checked ~ .pista .f2,
-#foto6:checked ~ .pista .f3 {
-  transform: translate(-50%, -50%) translateX(261%) scale(0.65);
-      opacity: 0;
-    z-index: 7;
-}
+/* adelantado 4 fotos */
+#pos4:checked ~ .fotos .foto:nth-child(1) { animation-delay: -14s; }
+#pos4:checked ~ .fotos .foto:nth-child(2) { animation-delay: -10.5s; }
+#pos4:checked ~ .fotos .foto:nth-child(3) { animation-delay: -7s; }
+#pos4:checked ~ .fotos .foto:nth-child(4) { animation-delay: -3.5s; }
+#pos4:checked ~ .fotos .foto:nth-child(5) { animation-delay: 0s; }
+#pos4:checked ~ .fotos .foto:nth-child(6) { animation-delay: -17.5s; }
 
- /* dos a la izquierda */
- #foto1:checked ~ .pista .f5,
-#foto2:checked ~ .pista .f6,
-
-
- #foto3:checked ~ .pista .f1,
- #foto4:checked ~ .pista .f2,
-#foto5:checked ~ .pista .f3,
-
- #foto6:checked ~ .pista .f4 {
-    transform: translate(-50%, -50%) translateX(-174%) scale(0.65);
-    opacity: 0.4;
-
-   z-index: 8;
-  }
-
- /* la anterior, a la izquierda */
-#foto1:checked ~ .pista .f6,
-   #foto2:checked ~ .pista .f1,
-#foto3:checked ~ .pista .f2,
-#foto4:checked ~ .pista .f3,
-
-#foto5:checked ~ .pista .f4,
- #foto6:checked ~ .pista .f5 {
-     transform: translate(-50%, -50%) translateX(-87%) scale(0.8);
-  opacity: 0.7;
-     z-index: 9;
-  }
+/* adelantado 5 fotos */
+#pos5:checked ~ .fotos .foto:nth-child(1) { animation-delay: -17.5s; }
+#pos5:checked ~ .fotos .foto:nth-child(2) { animation-delay: -14s; }
+#pos5:checked ~ .fotos .foto:nth-child(3) { animation-delay: -10.5s; }
+#pos5:checked ~ .fotos .foto:nth-child(4) { animation-delay: -7s; }
+#pos5:checked ~ .fotos .foto:nth-child(5) { animation-delay: -3.5s; }
+#pos5:checked ~ .fotos .foto:nth-child(6) { animation-delay: 0s; }
 
  /* flechas */
 .flecha {
@@ -271,38 +253,26 @@ main {
     width: 44px;
 	height: 44px;
     border-radius: 50%;
-
-
         background-color: rgba(255, 255, 255, 0.85);
       color: #222;
        font-size: 28px;
-
          line-height: 42px;
-
-
       text-align: center;
   cursor: pointer;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
     transition: background-color 0.2s, color 0.2s;
-
      z-index: 20;
   }
-
-
-
-
 .izq { left: 16px; }
 .der { right: 16px; }
-  /* solo se ven las flechas de la foto del centro */
-  #foto1:checked ~ .flechas .a1,
-#foto2:checked ~ .flechas .a2,
-#foto3:checked ~ .flechas .a3,
-#foto4:checked ~ .flechas .a4,
- #foto5:checked ~ .flechas .a5,
-#foto6:checked ~ .flechas .a6 {
+  /* solo se ven las flechas del radio marcado */
+#pos0:checked ~ .flechas .a0,
+#pos1:checked ~ .flechas .a1,
+#pos2:checked ~ .flechas .a2,
+#pos3:checked ~ .flechas .a3,
+#pos4:checked ~ .flechas .a4,
+#pos5:checked ~ .flechas .a5 {
          display: block;
-
-         
 }
 .flecha:hover {
     background-color: white;
@@ -313,44 +283,80 @@ main {
       color: white;
  }
 
-
-  /* puntos de abajo */
-.puntos {
-    position: absolute;
-    bottom: 14px;
-   left: 50%;
-	transform: translateX(-50%);
-    display: flex;
-   gap: 8px;
-      z-index: 20;
+/* se para al poner el raton encima */
+  .carrusel:hover .foto {
+    animation-play-state: paused;
 }
 
-
-
-  .puntos label {
-  width: 8px;
-
-     height: 8px;
-
-    border-radius: 50%;
-    background-color: #c4c4c8;
-      cursor: pointer;
- transition: width 0.3s, background-color 0.3s;
+/* la vuelta que dan las fotos */
+@keyframes girar {
+  0%, 12.86% {
+    transform: translate(-50%, -50%) translateX(0) scale(1);
+      opacity: 1; z-index: 5;
+  }
+   16.67%, 29.52% {
+    transform: translate(-50%, -50%) translateX(-260px) scale(0.8);
+    opacity: 0.7; z-index: 4;
+ }
+  33.33%, 46.19% {
+     transform: translate(-50%, -50%) translateX(-520px) scale(0.65);
+    opacity: 0.4; z-index: 3;
+  }
+  50% {
+    transform: translate(-50%, -50%) translateX(-780px) scale(0.5);
+      opacity: 0; z-index: 1;
+  }
+   50.01%, 62.86% {
+    transform: translate(-50%, -50%) translateX(780px) scale(0.5);
+    opacity: 0; z-index: 1;
+ }
+  66.67%, 79.52% {
+    transform: translate(-50%, -50%) translateX(520px) scale(0.65);
+     opacity: 0.4; z-index: 3;
+  }
+  83.33%, 96.19% {
+    transform: translate(-50%, -50%) translateX(260px) scale(0.8);
+    opacity: 0.7; z-index: 4;
+  }
+   100% {
+    transform: translate(-50%, -50%) translateX(0) scale(1);
+      opacity: 1; z-index: 5;
+  }
 }
-
-  .puntos label:hover {
-    background-color: #888;
-}
- /* el punto de la foto que se ve se hace alargado */
- #foto1:checked ~ .puntos .p1,
-#foto2:checked ~ .puntos .p2,
-  #foto3:checked ~ .puntos .p3,
-  #foto4:checked ~ .puntos .p4,
-#foto5:checked ~ .puntos .p5,
-  #foto6:checked ~ .puntos .p6 {
-    width: 22px;
-    border-radius: 4px;
-    background-color: #1b3a6b;
+/* lo mismo para el movil */
+@keyframes girar-movil {
+  0%, 12.86% {
+    transform: translate(-50%, -50%) translateX(0) scale(1);
+      opacity: 1; z-index: 5;
+  }
+   16.67%, 29.52% {
+    transform: translate(-50%, -50%) translateX(-170px) scale(0.8);
+    opacity: 0.7; z-index: 4;
+ }
+  33.33%, 46.19% {
+     transform: translate(-50%, -50%) translateX(-340px) scale(0.65);
+    opacity: 0.4; z-index: 3;
+  }
+  50% {
+    transform: translate(-50%, -50%) translateX(-510px) scale(0.5);
+      opacity: 0; z-index: 1;
+  }
+   50.01%, 62.86% {
+    transform: translate(-50%, -50%) translateX(510px) scale(0.5);
+    opacity: 0; z-index: 1;
+ }
+  66.67%, 79.52% {
+    transform: translate(-50%, -50%) translateX(340px) scale(0.65);
+     opacity: 0.4; z-index: 3;
+  }
+  83.33%, 96.19% {
+    transform: translate(-50%, -50%) translateX(170px) scale(0.8);
+    opacity: 0.7; z-index: 4;
+  }
+   100% {
+    transform: translate(-50%, -50%) translateX(0) scale(1);
+      opacity: 1; z-index: 5;
+  }
 }
 
    .titulo-pagina {
@@ -690,11 +696,15 @@ tfoot {
 
        width: 100%;
      max-width: 560px;
-    height: auto;
-     aspect-ratio: 16 / 9;
+    height: 315px;
       border: none;
     border-radius: 10px;
 }
+  /* espacio de arriba (antes era un br) */
+.con-espacio {
+     margin-top: 20px;
+}
+
   /* contacto y pedido */
 
   .contacto, .pedido {
@@ -728,6 +738,43 @@ tfoot {
  /* enlaces dentro del recuadro oscuro, en azul claro para que se lean */
 .datos a { color: #7fa8e0; }
 .datos a:hover { color: white; }
+
+/* contacto: cajitas arriba y el formulario debajo */
+ .contacto { flex-direction: column; align-items: center; }
+.info-contacto {
+    display: flex;
+      flex-wrap: wrap;
+   gap: 20px;
+    width: 100%;
+}
+ .info-caja {
+     flex: 1;
+   min-width: 220px;
+    background-color: #0f1f3a;
+     color: white;
+   padding: 22px;
+    border-radius: 10px;
+     line-height: 1.7;
+ }
+.info-caja .icono {
+     font-size: 30px;
+}
+  .info-caja h3 {
+    color: #7fa8e0;
+     margin: 5px 0;
+}
+ .info-caja ol { margin-left: 20px; }
+.info-caja a { color: #7fa8e0; }
+  .info-caja a:hover { color: white; }
+
+.form-contacto {
+    width: 100%;
+     max-width: 700px;
+}
+ .form-contacto h3 {
+     color: #1b3a6b;
+   margin-bottom: 15px;
+}
 
   form {
     flex: 2;
@@ -827,11 +874,9 @@ tfoot {
  .linea-contenido .campo { margin-bottom: 0; }
 
  /* lo que sale segun lo que eliges */
-form .solo-punto, form .solo-tarjeta, form .solo-reembolso { display: none; }
+form .solo-punto { display: none; }
 form:has(input[value="Punto de entrega"]:checked) .solo-domicilio { display: none; }
 form:has(input[value="Punto de entrega"]:checked) .solo-punto { display: block; }
-  form:has(input[value="Tarjeta"]:checked) .solo-tarjeta { display: block; }
-form:has(input[value="Contra reembolso"]:checked) .solo-reembolso { display: block; }
 
 
  /* en comprar: se ve el formulario de paypal o el de contra reembolso */
@@ -843,8 +888,19 @@ form:has(input[value="Contra reembolso"]:checked) .solo-reembolso { display: blo
 
 
 .form-reembolso { display: none; }
+ .form-banco { display: none; }
  .compra:has(#pago-reembolso:checked) .form-paypal { display: none; }
  .compra:has(#pago-reembolso:checked) .form-reembolso { display: block; }
+  .compra:has(#pago-banco:checked) .form-paypal { display: none; }
+.compra:has(#pago-banco:checked) .form-banco { display: block; }
+
+ /* aviso de que el pago con tarjeta es de mentira */
+.aviso-prueba {
+    background-color: #fff4d6;
+     border-radius: 8px;
+   padding: 10px;
+    font-size: 14px;
+}
 
 
 .boton-grande {
@@ -853,8 +909,8 @@ form:has(input[value="Contra reembolso"]:checked) .solo-reembolso { display: blo
     font-size: 17px;
   border-radius: 10px;
 }
-  /* tallas: solo salen las de la prenda que has elegido (con :has) */
-.tallas-arriba, .tallas-pantalon, .aviso-talla {
+  /* tallas: solo salen las de la prenda que eliges */
+.tallas-arriba, .tallas-pantalon, .tallas-calzado, .tallas-unica {
      display: none;
 
 
@@ -867,30 +923,17 @@ form:has(input[value="Contra reembolso"]:checked) .solo-reembolso { display: blo
 
 form:has(.arriba option:checked) .tallas-arriba { display: block; }
 form:has(.abajo option:checked) .tallas-pantalon { display: block; }
+ form:has(.pies option:checked) .tallas-calzado { display: block; }
+form:has(.unica option:checked) .tallas-unica { display: block; }
 
 
  form:has(.arriba option:checked) .elige-prenda,
 
-  form:has(.abajo option:checked) .elige-prenda {
+  form:has(.abajo option:checked) .elige-prenda,
+ form:has(.pies option:checked) .elige-prenda,
+  form:has(.unica option:checked) .elige-prenda {
       display: none;
  }
-/* si cambias de prenda y la talla de antes ya no vale */
- form:has(.abajo option:checked):has(.tallas-arriba input:checked) .aviso-talla,
- form:has(.arriba option:checked):has(.tallas-pantalon input:checked) .aviso-talla {
-      display: block;
-
-	  color: #d93a3a;
-	  font-weight: bold;
-   font-size: 14px;
-     margin-top: 6px;
-
- }
-form:has(.abajo option:checked):has(.tallas-arriba input:checked) input[type="submit"],
- form:has(.arriba option:checked):has(.tallas-pantalon input:checked) input[type="submit"] {
-
-background-color: #999;
-   pointer-events: none;
-  }
 label {
     display: block;
     font-weight: bold;
@@ -931,10 +974,6 @@ small {
   cursor: pointer;
 }
 
-
-  input[type="radio"], input[type="checkbox"] {
- accent-color: #1b3a6b;
- }
 
 
   input:focus, select:focus, textarea:focus {
@@ -1074,10 +1113,18 @@ footer a:hover { color: white; }
    .carrusel {
            height: 400px;
    }
+  .fondo-dk {
+      font-size: 220px;
+  }
+    iframe {
+       height: 200px;
+   }
 
    .foto {
 
         width: 220px;
+      height: 282px;
+       animation-name: girar-movil;
     }
       .fila {
 

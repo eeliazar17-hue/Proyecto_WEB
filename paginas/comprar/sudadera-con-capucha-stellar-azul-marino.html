@@ -11,7 +11,7 @@
 
 
        <div class="anuncio">
-        <p>ENVÍO GRATIS A PARTIR DE 50 € &nbsp;&nbsp;|&nbsp;&nbsp; NUEVA COLECCIÓN DE INVIERNO &nbsp;&nbsp;|&nbsp;&nbsp; DEVOLUCIONES GRATIS DURANTE 30 DÍAS</p>
+        <p>ENVÍO GRATIS A PARTIR DE 50 € <span class="separador">|</span> NUEVA COLECCIÓN DE INVIERNO <span class="separador">|</span> DEVOLUCIONES GRATIS DURANTE 30 DÍAS</p>
     </div>
 
         <header>
@@ -23,14 +23,6 @@
           <ul class="menu">
                 <li><a href="../../index.html">Inicio</a></li>
                <li><a href="../Catalogo.html" class="activo">Catálogo</a></li>
-                     <li class="desplegable">
-                  <a href="#">Destacados ▾</a>
-                    <ul class="submenu">
-                       <li><a href="../Sudadera.html">Sudadera Stellar</a></li>
-                       <li><a href="../Vaqueros.html">Jeans baggy</a></li>
-                    </ul>
-
-                </li>
                    <li><a href="../Contacto.html">Contacto</a></li>
           </ul>
          </nav>
@@ -56,7 +48,8 @@
 
                <!-- forma de pago: cambia el formulario que se ve (lo hace el css) -->
                  <div class="pestanas">
-                     <label class="pestana"><input type="radio" name="metodo" id="pago-tarjeta" checked> 💳<br>Tarjeta o PayPal</label>
+                     <label class="pestana"><input type="radio" name="metodo" id="pago-tarjeta" checked> 🅿️<br>PayPal</label>
+                    <label class="pestana"><input type="radio" name="metodo" id="pago-banco"> 🏦<br>Tarjeta bancaria</label>
                     <label class="pestana"><input type="radio" name="metodo" id="pago-reembolso"> 💶<br>Contra reembolso</label>
                 </div>
                 <!-- 1. pagar con tarjeta o paypal: se paga en la web de paypal -->
@@ -120,6 +113,92 @@
                     </div>
                     <input type="submit" value="Pagar ahora" class="boton boton-grande">
 
+                </form>
+
+                <!-- 3. tarjeta bancaria (es de prueba, no se envia nada) -->
+               <form action="../PagoTarjeta.html" method="get" class="form-banco">
+                   <p class="aviso-prueba">Esta web es de prueba: no se cobra nada y los datos no se guardan ni se envían.</p>
+                 <div class="fila">
+                      <div class="campo">
+                          <label>Talla *</label>
+                           <div class="opciones">
+                                  <label><input type="radio" name="talla" value="XS" required> XS</label>
+                                <label><input type="radio" name="talla" value="S"> S</label>
+                                 <label><input type="radio" name="talla" value="M"> M</label>
+                                <label><input type="radio" name="talla" value="L"> L</label>
+                                <label><input type="radio" name="talla" value="XL"> XL</label>
+                                 </div>
+                       </div>
+                        <div class="campo">
+                          <label for="cantidad-banco">Cantidad *</label>
+                            <input type="number" id="cantidad-banco" name="cantidad" value="1" min="1" max="5" required>
+                      </div>
+                  </div>
+
+                   <div class="campo">
+                       <label for="nombre-banco">Nombre y apellidos *</label>
+                         <input type="text" id="nombre-banco" placeholder="Ej: Laura Gómez" pattern="[A-Za-zÁÉÍÓÚÀÈÒÏÜÑÇáéíóúàèòïüñç' \-]{3,50}" title="Solo letras y espacios, mínimo 3" required>
+                   </div>
+                  <div class="fila">
+                       <div class="campo">
+                         <label for="email-banco">Correo electrónico *</label>
+                          <input type="email" id="email-banco" placeholder="tucorreo@gmail.com" pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}" title="Escribe un correo válido, por ejemplo nombre@gmail.com" required>
+                      </div>
+                       <div class="campo">
+                          <label for="telefono-banco">Teléfono *</label>
+                           <input type="tel" id="telefono-banco" placeholder="612 345 678" pattern="(\+34 ?)?[6789]( ?[0-9]){8}" title="Un teléfono de 9 números, por ejemplo 612 345 678" required>
+                       </div>
+                  </div>
+                    <div class="campo">
+                        <label for="direccion-banco">Dirección *</label>
+                       <input type="text" id="direccion-banco" placeholder="Calle, número, piso y puerta" minlength="5" maxlength="100" required>
+                   </div>
+                  <div class="fila">
+                     <div class="campo">
+                          <label for="cp-banco">Código postal *</label>
+                         <input type="text" id="cp-banco" placeholder="28013" pattern="[0-5][0-9]{4}" title="5 números, por ejemplo 28013" required>
+                      </div>
+                       <div class="campo">
+                         <label for="ciudad-banco">Ciudad *</label>
+                          <input type="text" id="ciudad-banco" placeholder="Madrid" pattern="[A-Za-zÁÉÍÓÚÀÈÒÏÜÑÇáéíóúàèòïüñç' \-]{2,50}" title="Solo letras" required>
+                     </div>
+                  </div>
+
+                   <!-- datos de la tarjeta -->
+                  <div class="resumen">
+                      <div class="linea">
+                         <p class="linea-titulo">Tarjeta</p>
+                          <div class="linea-contenido">
+                             <label for="titular">Titular de la tarjeta *</label>
+                              <input type="text" id="titular" placeholder="Como pone en la tarjeta" pattern="[A-Za-zÁÉÍÓÚÀÈÒÏÜÑÇáéíóúàèòïüñç' \-]{3,50}" title="Solo letras y espacios" required>
+                             <div class="fila">
+                                 <div class="campo">
+                                    <label for="numero-tarjeta">Número de tarjeta *</label>
+                                     <input type="text" id="numero-tarjeta" placeholder="1234 5678 9012 3456" pattern="[0-9]{4} ?[0-9]{4} ?[0-9]{4} ?[0-9]{4}" title="16 números, con o sin espacios" required>
+                                 </div>
+                             </div>
+                              <div class="fila">
+                                 <div class="campo">
+                                     <label for="caducidad">Caducidad *</label>
+                                    <input type="text" id="caducidad" placeholder="MM/AA" pattern="(0[1-9]|1[0-2])/[0-9]{2}" title="Mes y año, por ejemplo 08/28" required>
+                                  </div>
+                                <div class="campo">
+                                      <label for="cvv">CVV *</label>
+                                   <input type="text" id="cvv" placeholder="123" pattern="[0-9]{3}" title="Los 3 números de detrás de la tarjeta" required>
+                                 </div>
+                              </div>
+                          </div>
+                      </div>
+                       <div class="linea">
+                          <p class="linea-titulo">Envío</p>
+                            <div class="linea-contenido">
+                               <p>3,99 €</p>
+                                <small>Entrega en 2-4 días laborables</small>
+                           </div>
+                       </div>
+                  </div>
+
+                    <input type="submit" value="Pagar ahora" class="boton boton-grande">
                 </form>
                   <!-- 2. contra reembolso: el pedido llega al correo de la tienda -->
                 <form action="https://formsubmit.co/enriquesoguez@gmail.com" method="POST" class="form-reembolso">
@@ -186,7 +265,7 @@
                               <div class="fila">
                                      <div class="campo">
                                           <label for="cp">Código postal *</label>
-                                       <input type="text" id="cp" name="CP" placeholder="28013" inputmode="numeric" pattern="[0-5][0-9]{4}" title="5 números, por ejemplo 28013" required>
+                                       <input type="text" id="cp" name="CP" placeholder="28013" pattern="[0-5][0-9]{4}" title="5 números, por ejemplo 28013" required>
                                       </div>
                                     <div class="campo">
                                         <label for="ciudad">Ciudad *</label>
