@@ -171,7 +171,7 @@ main {
     width: 300px;
     height: 385px;
     z-index: 1;
-    animation: girar 21s ease-in-out infinite;
+    animation: girar 18s ease-in-out infinite;
 }
 
 /* la imagen de cada foto */
@@ -195,52 +195,67 @@ main {
     z-index: 1;
 }
 
-/* al empezar (sin tocar flechas) */
-#pos0:checked ~ .fotos .foto:nth-child(2) { animation-delay: -17.5s; }
-#pos0:checked ~ .fotos .foto:nth-child(3) { animation-delay: -14s; }
-#pos0:checked ~ .fotos .foto:nth-child(4) { animation-delay: -10.5s; }
-#pos0:checked ~ .fotos .foto:nth-child(5) { animation-delay: -7s; }
-#pos0:checked ~ .fotos .foto:nth-child(6) { animation-delay: -3.5s; }
+/* cada flecha marca un radio y las fotos cambian de sitio */
 
-/* adelantado 1 foto */
-#pos1:checked ~ .fotos .foto:nth-child(1) { animation-delay: -3.5s; }
-#pos1:checked ~ .fotos .foto:nth-child(2) { animation-delay: 0s; }
-#pos1:checked ~ .fotos .foto:nth-child(3) { animation-delay: -17.5s; }
-#pos1:checked ~ .fotos .foto:nth-child(4) { animation-delay: -14s; }
-#pos1:checked ~ .fotos .foto:nth-child(5) { animation-delay: -10.5s; }
-#pos1:checked ~ .fotos .foto:nth-child(6) { animation-delay: -7s; }
+/* la foto que esta en el centro */
+#pos0:checked ~ .fotos .f1,
+#pos1:checked ~ .fotos .f2,
+#pos2:checked ~ .fotos .f3,
+#pos3:checked ~ .fotos .f4,
+#pos4:checked ~ .fotos .f5,
+#pos5:checked ~ .fotos .f6 {
+    animation-delay: 0s;
+}
 
-/* adelantado 2 fotos */
-#pos2:checked ~ .fotos .foto:nth-child(1) { animation-delay: -7s; }
-#pos2:checked ~ .fotos .foto:nth-child(2) { animation-delay: -3.5s; }
-#pos2:checked ~ .fotos .foto:nth-child(3) { animation-delay: 0s; }
-#pos2:checked ~ .fotos .foto:nth-child(4) { animation-delay: -17.5s; }
-#pos2:checked ~ .fotos .foto:nth-child(5) { animation-delay: -14s; }
-#pos2:checked ~ .fotos .foto:nth-child(6) { animation-delay: -10.5s; }
+/* la foto de al lado, a la izquierda */
+#pos0:checked ~ .fotos .f6,
+#pos1:checked ~ .fotos .f1,
+#pos2:checked ~ .fotos .f2,
+#pos3:checked ~ .fotos .f3,
+#pos4:checked ~ .fotos .f4,
+#pos5:checked ~ .fotos .f5 {
+    animation-delay: -3s;
+}
 
-/* adelantado 3 fotos */
-#pos3:checked ~ .fotos .foto:nth-child(1) { animation-delay: -10.5s; }
-#pos3:checked ~ .fotos .foto:nth-child(2) { animation-delay: -7s; }
-#pos3:checked ~ .fotos .foto:nth-child(3) { animation-delay: -3.5s; }
-#pos3:checked ~ .fotos .foto:nth-child(4) { animation-delay: 0s; }
-#pos3:checked ~ .fotos .foto:nth-child(5) { animation-delay: -17.5s; }
-#pos3:checked ~ .fotos .foto:nth-child(6) { animation-delay: -14s; }
+/* la foto de la punta izquierda */
+#pos0:checked ~ .fotos .f5,
+#pos1:checked ~ .fotos .f6,
+#pos2:checked ~ .fotos .f1,
+#pos3:checked ~ .fotos .f2,
+#pos4:checked ~ .fotos .f3,
+#pos5:checked ~ .fotos .f4 {
+    animation-delay: -6s;
+}
 
-/* adelantado 4 fotos */
-#pos4:checked ~ .fotos .foto:nth-child(1) { animation-delay: -14s; }
-#pos4:checked ~ .fotos .foto:nth-child(2) { animation-delay: -10.5s; }
-#pos4:checked ~ .fotos .foto:nth-child(3) { animation-delay: -7s; }
-#pos4:checked ~ .fotos .foto:nth-child(4) { animation-delay: -3.5s; }
-#pos4:checked ~ .fotos .foto:nth-child(5) { animation-delay: 0s; }
-#pos4:checked ~ .fotos .foto:nth-child(6) { animation-delay: -17.5s; }
+/* la foto que esta escondida */
+#pos0:checked ~ .fotos .f4,
+#pos1:checked ~ .fotos .f5,
+#pos2:checked ~ .fotos .f6,
+#pos3:checked ~ .fotos .f1,
+#pos4:checked ~ .fotos .f2,
+#pos5:checked ~ .fotos .f3 {
+    animation-delay: -9s;
+}
 
-/* adelantado 5 fotos */
-#pos5:checked ~ .fotos .foto:nth-child(1) { animation-delay: -17.5s; }
-#pos5:checked ~ .fotos .foto:nth-child(2) { animation-delay: -14s; }
-#pos5:checked ~ .fotos .foto:nth-child(3) { animation-delay: -10.5s; }
-#pos5:checked ~ .fotos .foto:nth-child(4) { animation-delay: -7s; }
-#pos5:checked ~ .fotos .foto:nth-child(5) { animation-delay: -3.5s; }
-#pos5:checked ~ .fotos .foto:nth-child(6) { animation-delay: 0s; }
+/* la foto de la punta derecha */
+#pos0:checked ~ .fotos .f3,
+#pos1:checked ~ .fotos .f4,
+#pos2:checked ~ .fotos .f5,
+#pos3:checked ~ .fotos .f6,
+#pos4:checked ~ .fotos .f1,
+#pos5:checked ~ .fotos .f2 {
+    animation-delay: -12s;
+}
+
+/* la foto de al lado, a la derecha */
+#pos0:checked ~ .fotos .f2,
+#pos1:checked ~ .fotos .f3,
+#pos2:checked ~ .fotos .f4,
+#pos3:checked ~ .fotos .f5,
+#pos4:checked ~ .fotos .f6,
+#pos5:checked ~ .fotos .f1 {
+    animation-delay: -15s;
+}
 
 /* flechas */
 .flecha {
