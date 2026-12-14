@@ -1,221 +1,229 @@
 <!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
+  <html lang="es">
+ <head>
+   <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hacer un pedido - Deakachi</title>
+  <title>Hacer un pedido - Deakachi</title>
     <link rel="stylesheet" href="../css/Estilo.css">
 </head>
 <body>
 
-    <div class="anuncio">
-        <p>ENVÍO GRATIS A PARTIR DE 50 € &nbsp;&nbsp;|&nbsp;&nbsp; NUEVA COLECCIÓN DE INVIERNO &nbsp;&nbsp;|&nbsp;&nbsp; DEVOLUCIONES GRATIS DURANTE 30 DÍAS</p>
-    </div>
 
-    <header>
+
+
+     <div class="anuncio">
+           <p>ENVÍO GRATIS A PARTIR DE 50 € &nbsp;&nbsp;|&nbsp;&nbsp; NUEVA COLECCIÓN DE INVIERNO &nbsp;&nbsp;|&nbsp;&nbsp; DEVOLUCIONES GRATIS DURANTE 30 DÍAS</p>
+    </div>
+     <header>
         <a href="../index.html" class="logo">
-            <img src="../img/logo.svg" alt="Logo de Deakachi">
+               <img src="../img/logo.svg" alt="Logo de Deakachi">
             <h1>DEAKACHI</h1>
-        </a>
-        <nav>
+	      </a>
+         <nav>
             <ul class="menu">
-                <li><a href="../index.html">Inicio</a></li>
-                <li><a href="Catalogo.html">Catálogo</a></li>
+	           <li><a href="../index.html">Inicio</a></li>
+             <li><a href="Catalogo.html">Catálogo</a></li>
                 <li class="desplegable">
-                    <a href="#">Destacados ▾</a>
-                    <ul class="submenu">
-                        <li><a href="Sudadera.html">Sudadera Stellar</a></li>
-                        <li><a href="Vaqueros.html">Jeans baggy</a></li>
+                      <a href="#">Destacados ▾</a>
+	             <ul class="submenu">
+                           <li><a href="Sudadera.html">Sudadera Stellar</a></li>
+                      <li><a href="Vaqueros.html">Jeans baggy</a></li>
                     </ul>
                 </li>
                 <li><a href="Contacto.html">Contacto</a></li>
+
             </ul>
-        </nav>
+             </nav>
     </header>
+
 
     <main>
 
-        <div class="titulo-pagina">
-            <h2>Hacer un pedido</h2>
-            <p>Elige la prenda y la talla y déjanos tus datos. Antes de enviarlo te escribimos para confirmar que todo está bien.</p>
+
+     <div class="titulo-pagina">
+              <h2>Hacer un pedido</h2>
+	          <p>Elige la prenda y la talla y déjanos tus datos. Antes de enviarlo te escribimos para confirmar que todo está bien.</p>
         </div>
 
         <div class="pedido">
 
-            <div class="datos">
-                <h3>Cómo funciona</h3>
-                <ol>
+
+              <div class="datos">
+               <h3>Cómo funciona</h3>
+              <ol>
                     <li>Elige la prenda, la talla y cuántas quieres.</li>
-                    <li>Rellena tus datos y la dirección de envío.</li>
+                   <li>Rellena tus datos y la dirección de envío.</li>
                     <li>En menos de 24 horas te escribimos para confirmar el pedido y decirte el total.</li>
                     <li>Lo preparamos y te llega en 2-4 días laborables.</li>
-                </ol>
+                     </ol>
 
                 <h3>Envío</h3>
-                <p>3,99 €. Gratis si el pedido es de 50 € o más.</p>
+                  <p>3,99 €. Gratis si el pedido es de 50 € o más.</p>
 
-                <h3>Pago</h3>
-                <p>Aquí se paga contra reembolso: pagas al repartidor cuando te llega el pedido.</p>
-                <p>Si prefieres pagar con tarjeta o PayPal, busca la prenda en el <a href="Catalogo.html">catálogo</a> y dale a "Comprar".</p>
+                 <h3>Pago</h3>
+               <p>Aquí se paga contra reembolso: pagas al repartidor cuando te llega el pedido.</p>
 
-                <h3>¿Más de una prenda?</h3>
-                <p>Elige una aquí y apunta las demás en comentarios, con su talla.</p>
+                 <p>Si prefieres pagar con tarjeta o PayPal, busca la prenda en el <a href="Catalogo.html">catálogo</a> y dale a "Comprar".</p>
+
+               <h3>¿Más de una prenda?</h3>
+              <p>Elige una aquí y apunta las demás en comentarios, con su talla.</p>
             </div>
-
-            <!-- formulario de pedido, llega al correo de la tienda -->
+             <!-- formulario de pedido, llega al correo de la tienda -->
             <form action="https://formsubmit.co/enriquesoguez@gmail.com" method="POST">
+                    <!-- cosas que pide formsubmit -->
+                  <input type="hidden" name="_subject" value="Nuevo pedido en la web de Deakachi">
+	            <input type="hidden" name="_next" value="https://eeliazar17-hue.github.io/Proyecto_WEB/paginas/PedidoRecibido.html">
+              <input type="hidden" name="_captcha" value="false">
 
-                <!-- cosas que pide formsubmit -->
-                <input type="hidden" name="_subject" value="Nuevo pedido en la web de Deakachi">
-                <input type="hidden" name="_next" value="https://eeliazar17-hue.github.io/Proyecto_WEB/paginas/PedidoRecibido.html">
-                <input type="hidden" name="_captcha" value="false">
-                <input type="hidden" name="_template" value="table">
+                   <input type="hidden" name="_template" value="table">
                 <input type="text" name="_honey" class="oculto" tabindex="-1" autocomplete="off">
 
+
                 <p class="estado"></p>
+
 
                 <div class="campo">
                     <label for="prenda">Prenda *</label>
                     <select id="prenda" name="Prenda" required>
                         <option value="">Elige una prenda</option>
                         <optgroup label="Camisetas" class="arriba">
-                            <option>Camiseta oversize Spider-Man de rayas - 19,99 €</option>
-                            <option>Camiseta oversize Spider-Man gris lavado - 19,99 €</option>
-                            <option>Camiseta oversize Spider-Man roja - 14,99 €</option>
-                            <option>Camiseta oversize básica blanca - 12,99 €</option>
-                            <option>Camiseta oversize gris con globo - 17,99 €</option>
+                           <option>Camiseta oversize Spider-Man de rayas - 19,99 €</option>
+                             <option>Camiseta oversize Spider-Man gris lavado - 19,99 €</option>
+                             <option>Camiseta oversize Spider-Man roja - 14,99 €</option>
+                             <option>Camiseta oversize básica blanca - 12,99 €</option>
+                          <option>Camiseta oversize gris con globo - 17,99 €</option>
                             <option>Camiseta oversize gris lavado con flor - 17,99 €</option>
                             <option>Camiseta oversize negra con logo - 17,99 €</option>
                             <option>Camiseta manga larga blanca con paneles - 24,99 €</option>
-                            <option>Camiseta manga larga básica blanca - 15,99 €</option>
-                            <option>Camiseta manga larga básica negra - 15,99 €</option>
+                           <option>Camiseta manga larga básica blanca - 15,99 €</option>
+	                          <option>Camiseta manga larga básica negra - 15,99 €</option>
                             <option>Camiseta manga larga gris con costuras - 17,99 €</option>
-                            <option>Camiseta manga larga negra con logo - 17,99 €</option>
-                            <option>Camiseta manga larga raglán blanca y azul marino - 12,99 €</option>
+                               <option>Camiseta manga larga negra con logo - 17,99 €</option>
+                              <option>Camiseta manga larga raglán blanca y azul marino - 12,99 €</option>
                         </optgroup>
                         <optgroup label="Sudaderas y chaquetas" class="arriba">
                             <option>Chaqueta acolchada negra con capucha - 19,99 €</option>
-                            <option>Sudadera con capucha y cremallera bicolor - 24,99 €</option>
+
+                               <option>Sudadera con capucha y cremallera bicolor - 24,99 €</option>
                             <option>Jersey de punto azul eléctrico - 24,99 €</option>
-                            <option>Sudadera con capucha gris degradado estampada - 17,99 €</option>
+                              <option>Sudadera con capucha gris degradado estampada - 17,99 €</option>
                             <option>Sudadera con capucha y cremallera rosa - 24,99 €</option>
-                            <option>Sudadera con capucha Stellar azul marino - 24,99 €</option>
-                        </optgroup>
-                        <optgroup label="Pantalones" class="abajo">
+                           <option>Sudadera con capucha Stellar azul marino - 24,99 €</option>
+                            </optgroup>
+                             <optgroup label="Pantalones" class="abajo">
                             <option>Jeans baggy azul lavado - 19,99 €</option>
-                            <option>Pantalón jogger ancho gris - 24,99 €</option>
-                            <option>Jeans wide leg oscuro con costuras - 29,99 €</option>
-                            <option>Jeans barrel azul oscuro - 19,99 €</option>
-                            <option>Jeans wide leg negro lavado - 24,99 €</option>
+                          <option>Pantalón jogger ancho gris - 24,99 €</option>
+
+                               <option>Jeans wide leg oscuro con costuras - 29,99 €</option>
+                              <option>Jeans barrel azul oscuro - 19,99 €</option>
+                           <option>Jeans wide leg negro lavado - 24,99 €</option>
                             <option>Pantalón barrel camuflaje - 19,99 €</option>
                             <option>Pantalón jogger ancho rosa - 24,99 €</option>
-                            <option>Pantalón jogger barrel negro - 25,99 €</option>
-                            <option>Pantalón jogger barrel marrón - 25,99 €</option>
-                            <option>Pantalón jogger recto negro - 22,99 €</option>
+                              <option>Pantalón jogger barrel negro - 25,99 €</option>
+                                 <option>Pantalón jogger barrel marrón - 25,99 €</option>
+                         <option>Pantalón jogger recto negro - 22,99 €</option>
                             <option>Pantalón ancho marrón de cuadros con vivos - 20,99 €</option>
-                            <option>Jeans baggy marrón lavado con cinturón - 39,99 €</option>
-                            <option>Pantalón cargo naranja estampado de flores - 35,99 €</option>
-                            <option>Pantalón barrel camuflaje gris - 35,99 €</option>
+                           <option>Jeans baggy marrón lavado con cinturón - 39,99 €</option>
+                               <option>Pantalón cargo naranja estampado de flores - 35,99 €</option>
+                          <option>Pantalón barrel camuflaje gris - 35,99 €</option>
                             <option>Pantalón barrel camuflaje rosa - 26,99 €</option>
-                            <option>Jeans barrel azul desgastado - 39,99 €</option>
-                            <option>Pantalón barrel gris con pinzas - 29,99 €</option>
-                            <option>Jeans balloon azul oscuro - 35,99 €</option>
+                             <option>Jeans barrel azul desgastado - 39,99 €</option>
+                         <option>Pantalón barrel gris con pinzas - 29,99 €</option>
+                                 <option>Jeans balloon azul oscuro - 35,99 €</option>
                         </optgroup>
-                    </select>
-                </div>
-
-                <div class="fila">
-                    <!-- solo se ven las tallas de la prenda elegida (lo hace el css) -->
+                        </select>
+               </div>
+                     <div class="fila">
+	                <!-- solo se ven las tallas de la prenda elegida (lo hace el css) -->
                     <div class="campo">
-                        <label>Talla *</label>
-                        <p class="elige-prenda">Elige primero la prenda y te salen sus tallas.</p>
+	                     <label>Talla *</label>
+                      <p class="elige-prenda">Elige primero la prenda y te salen sus tallas.</p>
                         <div class="opciones tallas-arriba">
-                            <label><input type="radio" name="Talla" value="XS" required> XS</label>
-                            <label><input type="radio" name="Talla" value="S"> S</label>
-                            <label><input type="radio" name="Talla" value="M"> M</label>
-                            <label><input type="radio" name="Talla" value="L"> L</label>
-                            <label><input type="radio" name="Talla" value="XL"> XL</label>
+                          <label><input type="radio" name="Talla" value="XS" required> XS</label>
+                          <label><input type="radio" name="Talla" value="S"> S</label>
+                             <label><input type="radio" name="Talla" value="M"> M</label>
+                             <label><input type="radio" name="Talla" value="L"> L</label>
+                           <label><input type="radio" name="Talla" value="XL"> XL</label>
                         </div>
-                        <div class="opciones tallas-pantalon">
+	                    <div class="opciones tallas-pantalon">
                             <label><input type="radio" name="Talla" value="36"> 36</label>
-                            <label><input type="radio" name="Talla" value="38"> 38</label>
-                            <label><input type="radio" name="Talla" value="40"> 40</label>
+                             <label><input type="radio" name="Talla" value="38"> 38</label>
+                          <label><input type="radio" name="Talla" value="40"> 40</label>
                             <label><input type="radio" name="Talla" value="42"> 42</label>
-                            <label><input type="radio" name="Talla" value="44"> 44</label>
-                        </div>
+
+                           <label><input type="radio" name="Talla" value="44"> 44</label>
+                          </div>
                         <p class="aviso-talla">Has cambiado de prenda: vuelve a elegir la talla.</p>
-                    </div>
+	                     </div>
 
-                    <div class="campo">
-                        <label for="cantidad">Cantidad *</label>
-                        <input type="number" id="cantidad" name="Cantidad" value="1" min="1" max="5" required>
-                    </div>
-                </div>
 
+                      <div class="campo">
+                    <label for="cantidad">Cantidad *</label>
+                         <input type="number" id="cantidad" name="Cantidad" value="1" min="1" max="5" required>
+                      </div>
+                  </div>
                 <div class="campo">
-                    <label for="nombre">Nombre y apellidos *</label>
+                       <label for="nombre">Nombre y apellidos *</label>
                     <input type="text" id="nombre" name="Nombre" placeholder="Ej: Laura Gómez" pattern="[A-Za-zÁÉÍÓÚÀÈÒÏÜÑÇáéíóúàèòïüñç' \-]{3,50}" title="Solo letras y espacios, mínimo 3" required>
                 </div>
-
                 <div class="fila">
-                    <div class="campo">
+	                 <div class="campo">
                         <label for="email">Correo electrónico *</label>
-                        <input type="email" id="email" name="email" placeholder="tucorreo@gmail.com" pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}" title="Escribe un correo válido, por ejemplo nombre@gmail.com" required>
-                    </div>
+                         <input type="email" id="email" name="email" placeholder="tucorreo@gmail.com" pattern="[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}" title="Escribe un correo válido, por ejemplo nombre@gmail.com" required>
+                       </div>
+
 
                     <div class="campo">
                         <label for="telefono">Teléfono *</label>
-                        <input type="tel" id="telefono" name="Teléfono" placeholder="612 345 678" pattern="(\+34 ?)?[6789]( ?[0-9]){8}" title="Un teléfono de 9 números, por ejemplo 612 345 678" required>
-                    </div>
-                </div>
+                          <input type="tel" id="telefono" name="Teléfono" placeholder="612 345 678" pattern="(\+34 ?)?[6789]( ?[0-9]){8}" title="Un teléfono de 9 números, por ejemplo 612 345 678" required>
 
-                <div class="campo">
-                    <label for="direccion">Dirección *</label>
-                    <input type="text" id="direccion" name="Dirección" placeholder="Calle, número, piso y puerta" minlength="5" maxlength="100" required>
+	             </div>
                 </div>
-
+                  <div class="campo">
+                      <label for="direccion">Dirección *</label>
+                      <input type="text" id="direccion" name="Dirección" placeholder="Calle, número, piso y puerta" minlength="5" maxlength="100" required>
+	            </div>
                 <div class="fila">
-                    <div class="campo">
-                        <label for="cp">Código postal *</label>
-                        <input type="text" id="cp" name="CP" placeholder="28013" inputmode="numeric" pattern="[0-5][0-9]{4}" title="5 números, por ejemplo 28013" required>
-                    </div>
-
-                    <div class="campo">
+                  <div class="campo">
+	                    <label for="cp">Código postal *</label>
+	                    <input type="text" id="cp" name="CP" placeholder="28013" inputmode="numeric" pattern="[0-5][0-9]{4}" title="5 números, por ejemplo 28013" required>
+                  </div>
+	                <div class="campo">
                         <label for="ciudad">Ciudad *</label>
-                        <input type="text" id="ciudad" name="Ciudad" placeholder="Madrid" pattern="[A-Za-zÁÉÍÓÚÀÈÒÏÜÑÇáéíóúàèòïüñç' \-]{2,50}" title="Solo letras" required>
-                    </div>
-                </div>
-
-                <div class="campo">
-                    <label>Forma de pago *</label>
+                           <input type="text" id="ciudad" name="Ciudad" placeholder="Madrid" pattern="[A-Za-zÁÉÍÓÚÀÈÒÏÜÑÇáéíóúàèòïüñç' \-]{2,50}" title="Solo letras" required>
+                      </div>
+                     </div>
+              <div class="campo">
+                        <label>Forma de pago *</label>
                     <div class="opciones">
-                        <label><input type="radio" name="Pago" value="Contra reembolso" required> Contra reembolso (pagas al repartidor)</label>
-                    </div>
-                </div>
+                       <label><input type="radio" name="Pago" value="Contra reembolso" required> Contra reembolso (pagas al repartidor)</label>
+                      </div>
+                  </div>
+
 
                 <div class="campo">
-                    <label for="comentarios">Comentarios</label>
+                   <label for="comentarios">Comentarios</label>
                     <textarea id="comentarios" name="Comentarios" rows="4" placeholder="Otras prendas que quieras, con su talla, o algo que tenga que saber el repartidor..."></textarea>
                 </div>
 
-                <div class="campo">
-                    <label class="check"><input type="checkbox" name="Privacidad" value="Sí" required> Acepto que Deakachi use mis datos solo para gestionar este pedido *</label>
-                </div>
 
-                <input type="submit" value="Hacer pedido" class="boton">
-                <input type="reset" value="Borrar" class="boton borrar">
+                   <div class="campo">
+	                   <label class="check"><input type="checkbox" name="Privacidad" value="Sí" required> Acepto que Deakachi use mis datos solo para gestionar este pedido *</label>
+              </div>
+                  <input type="submit" value="Hacer pedido" class="boton">
+	          <input type="reset" value="Borrar" class="boton borrar">
+
 
             </form>
-
         </div>
 
+
+
     </main>
-
-    <a href="#" class="subir">↑</a>
-
-    <footer>
-        <p>© 2026 Deakachi</p>
-    </footer>
-
+      <a href="#" class="subir">↑</a>
+	<footer>
+          <p>© 2026 Deakachi</p>
+      </footer>
 </body>
-</html>
+  </html>

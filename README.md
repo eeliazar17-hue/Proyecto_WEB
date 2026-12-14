@@ -6,7 +6,7 @@ Está hecha solo con HTML y CSS, sin JavaScript ni librerías.
 
 ## Páginas
 
-- **Inicio** (`index.html`): la portada, qué es la tienda, cómo hacer un pedido, lo más vendido y un vídeo corto sobre cómo llevar ropa ancha.
+- **Inicio** (`index.html`): un carrusel con algunas prendas, qué es la tienda, cómo hacer un pedido, lo más vendido y un vídeo corto sobre cómo llevar ropa ancha.
 - **Catálogo** (`paginas/Catalogo.html`): las 37 prendas en tarjetas, separadas en camisetas, sudaderas y pantalones. Hay 2 destacadas y todas tienen botón de comprar.
 - **Sudadera Stellar** (`paginas/Sudadera.html`): ficha de la primera prenda destacada, con tabla de tallas, vídeo y enlaces.
 - **Jeans baggy** (`paginas/Vaqueros.html`): ficha de la segunda prenda destacada.
@@ -28,13 +28,13 @@ Los formularios de contacto y de pedido mandan lo que escribe el cliente al corr
 ## Carpetas
 
 - `css/` la hoja de estilos
-- `img/` el logo y la foto de la portada
+- `img/` el logo y las fotos del carrusel (en `img/carrusel/`)
 - `paginas/` todas las páginas menos el inicio
 
 ## Elementos originales
 
-- Foto de portada a todo el ancho con el botón del catálogo encima.
-- Barra naranja arriba del todo con los envíos y las devoluciones.
+- Carrusel en la portada hecho solo con CSS: cada foto tiene un radio escondido y con `:checked` se coloca la elegida en el centro y las demás a los lados, más pequeñas. Se mueve con las flechas, con los puntos o pinchando en una foto.
+- Barra azul arriba del todo con los envíos y las devoluciones.
 - Menú desplegable "Destacados" hecho solo con CSS (`:hover`).
 - La cabecera se queda fija arriba al bajar (`position: sticky`).
 - Tallas que cambian según la prenda que eliges en el pedido (`:has()`).
@@ -45,8 +45,7 @@ Los formularios de contacto y de pedido mandan lo que escribe el cliente al corr
 - Botón redondo para volver arriba.
 - En los formularios sale un mensaje en rojo o en verde según si está todo bien o no, y el botón de enviar se pone gris si falta algo.
 - Las filas de las tablas cambian de color al pasar el ratón.
-- Transiciones suaves: las tarjetas se hacen un poco más grandes, las cajas del inicio y el botón de volver arriba suben un poco, y los botones cambian de color poco a poco.
-- El botón de la portada aparece despacio al cargar la página.
+- Transiciones suaves: las cajas del inicio y el botón de volver arriba suben un poco, los botones cambian de color poco a poco y las fotos del carrusel se deslizan al cambiar.
 
 ## Ver la web
 

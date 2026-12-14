@@ -1,126 +1,175 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Deakachi</title>
-    <link rel="stylesheet" href="css/Estilo.css">
-</head>
+
+          <link rel="stylesheet" href="css/Estilo.css">
+ </head>
 <body>
+           <div class="anuncio">
+       <p>ENVÍO GRATIS A PARTIR DE 50 € &nbsp;&nbsp;|&nbsp;&nbsp; NUEVA COLECCIÓN DE INVIERNO &nbsp;&nbsp;|&nbsp;&nbsp; DEVOLUCIONES GRATIS DURANTE 30 DÍAS</p>
+      </div>
 
-    <div class="anuncio">
-        <p>ENVÍO GRATIS A PARTIR DE 50 € &nbsp;&nbsp;|&nbsp;&nbsp; NUEVA COLECCIÓN DE INVIERNO &nbsp;&nbsp;|&nbsp;&nbsp; DEVOLUCIONES GRATIS DURANTE 30 DÍAS</p>
-    </div>
 
-    <header>
-        <a href="index.html" class="logo">
+       <header>
+	      <a href="index.html" class="logo">
             <img src="img/logo.svg" alt="Logo de Deakachi">
             <h1>DEAKACHI</h1>
-        </a>
-        <!-- menu -->
-        <nav>
-            <ul class="menu">
-                <li><a href="index.html" class="activo">Inicio</a></li>
-                <li><a href="paginas/Catalogo.html">Catálogo</a></li>
+           </a>
+	    <!-- menu -->
+       <nav>
+              <ul class="menu">
+                 <li><a href="index.html" class="activo">Inicio</a></li>
+                  <li><a href="paginas/Catalogo.html">Catálogo</a></li>
                 <li class="desplegable">
                     <a href="#">Destacados ▾</a>
                     <ul class="submenu">
-                        <li><a href="paginas/Sudadera.html">Sudadera Stellar</a></li>
+
+                     <li><a href="paginas/Sudadera.html">Sudadera Stellar</a></li>
                         <li><a href="paginas/Vaqueros.html">Jeans baggy</a></li>
-                    </ul>
-                </li>
-                <li><a href="paginas/Contacto.html">Contacto</a></li>
-            </ul>
-        </nav>
-    </header>
+                   </ul>
+                  </li>
+                     <li><a href="paginas/Contacto.html">Contacto</a></li>
+              </ul>
+          </nav>
+      </header>
 
-    <!-- portada a todo el ancho, la foto ya lleva el logo -->
-    <section class="portada">
-        <img src="img/portada.webp" alt="Deakachi Streetwear: chico con ropa ancha negra dentro de la tienda">
-        <div class="portada-boton">
-            <a href="paginas/Catalogo.html" class="boton">Ver catálogo</a>
+      <!-- carrusel de la portada, sin javascript: el radio marcado dice que foto va en el centro -->
+
+	 <section class="carrusel">
+        <input type="radio" name="carrusel" id="foto1" checked>
+        <input type="radio" name="carrusel" id="foto2">
+          <input type="radio" name="carrusel" id="foto3">
+          <input type="radio" name="carrusel" id="foto4">
+          <input type="radio" name="carrusel" id="foto5">
+        <input type="radio" name="carrusel" id="foto6">
+        <!-- las fotos, al pinchar una se pone en el centro -->
+        <div class="pista">
+              <label for="foto1" class="foto f1"><img src="img/carrusel/pantalon-jogger-rosa.jpg" alt="Pantalón jogger ancho rosa"></label>
+             <label for="foto2" class="foto f2"><img src="img/carrusel/pantalon-camuflaje.jpg" alt="Pantalón barrel camuflaje"></label>
+               <label for="foto3" class="foto f3"><img src="img/carrusel/sudadera-stellar.jpg" alt="Sudadera con capucha Stellar azul marino"></label>
+             <label for="foto4" class="foto f4"><img src="img/carrusel/chaqueta-negra.jpg" alt="Chaqueta acolchada negra con capucha"></label>
+            <label for="foto5" class="foto f5"><img src="img/carrusel/camiseta-spiderman-gris.jpg" alt="Camiseta oversize Spider-Man gris lavado"></label>
+            <label for="foto6" class="foto f6"><img src="img/carrusel/camiseta-spiderman-roja.jpg" alt="Camiseta oversize Spider-Man roja"></label>
         </div>
-    </section>
+        <!-- flechas: hay dos por cada foto y solo se ven las de la que esta en el centro -->
+        <div class="flechas">
+             <label for="foto6" class="flecha izq a1">&#8249;</label>
+            <label for="foto2" class="flecha der a1">&#8250;</label>
 
-    <main>
+             <label for="foto1" class="flecha izq a2">&#8249;</label>
+            <label for="foto3" class="flecha der a2">&#8250;</label>
+             <label for="foto2" class="flecha izq a3">&#8249;</label>
+
+            <label for="foto4" class="flecha der a3">&#8250;</label>
+           <label for="foto3" class="flecha izq a4">&#8249;</label>
+               <label for="foto5" class="flecha der a4">&#8250;</label>
+            <label for="foto4" class="flecha izq a5">&#8249;</label>
+            <label for="foto6" class="flecha der a5">&#8250;</label>
+            <label for="foto5" class="flecha izq a6">&#8249;</label>
+             <label for="foto1" class="flecha der a6">&#8250;</label>
+        </div>
+      <!-- puntos de abajo -->
+         <div class="puntos">
+            <label for="foto1" class="p1"></label>
+                <label for="foto2" class="p2"></label>
+          <label for="foto3" class="p3"></label>
+             <label for="foto4" class="p4"></label>
+          <label for="foto5" class="p5"></label>
+            <label for="foto6" class="p6"></label>
+        </div>
+      </section>
+
+
+   <main>
+
+
 
         <section class="bloque">
-            <h2>¿Qué es Deakachi?</h2>
+	          <h2>¿Qué es Deakachi?</h2>
             <p>Deakachi es una tienda de ropa streetwear. Vendemos camisetas, sudaderas y pantalones anchos, de esos que son cómodos y encima quedan bien. En la web tienes todo lo que hay ahora en la tienda, con el precio de cada prenda y la nota que le han puesto los clientes.</p>
-            <br>
-            <h3>Cómo hacer un pedido</h3>
-            <ol>
-                <li>Busca la prenda en el <a href="paginas/Catalogo.html">catálogo</a> y dale a "Comprar".</li>
+	           <br>
+           <h3>Cómo hacer un pedido</h3>
+           <ol>
+                 <li>Busca la prenda en el <a href="paginas/Catalogo.html">catálogo</a> y dale a "Comprar".</li>
                 <li>Elige la talla, rellena tus datos y envía el pedido.</li>
-                <li>En menos de 24 horas te escribimos para confirmarlo.</li>
-                <li>Te llega a casa en 2-4 días laborables. Puedes pagar con tarjeta o al repartidor cuando te llegue.</li>
+                  <li>En menos de 24 horas te escribimos para confirmarlo.</li>
+	               <li>Te llega a casa en 2-4 días laborables. Puedes pagar con tarjeta o al repartidor cuando te llegue.</li>
             </ol>
-            <p>Si tienes cualquier duda, escríbenos desde <a href="paginas/Contacto.html">contacto</a>.</p>
-        </section>
+	        <p>Si tienes cualquier duda, escríbenos desde <a href="paginas/Contacto.html">contacto</a>.</p>
+          </section>
 
-        <section class="accesos">
+          <section class="accesos">
             <a href="paginas/Catalogo.html" class="caja">
-                <h3>Catálogo</h3>
+	            <h3>Catálogo</h3>
                 <p>Todas las prendas que tenemos ahora mismo, con su precio.</p>
             </a>
-            <a href="paginas/Pedido.html" class="caja">
-                <h3>Hacer un pedido</h3>
+	        <a href="paginas/Pedido.html" class="caja">
+              <h3>Hacer un pedido</h3>
                 <p>Elige prenda y talla y te lo mandamos a casa.</p>
-            </a>
-            <a href="paginas/Contacto.html" class="caja">
-                <h3>Contacto</h3>
-                  <p>¿Dudas con una talla o con un pedido? Escríbenos.</p>
-            </a>
+              </a>
+          <a href="paginas/Contacto.html" class="caja">
+                     <h3>Contacto</h3>
+                   <p>¿Dudas con una talla o con un pedido? Escríbenos.</p>
+	          </a>
+
         </section>
 
-        <section class="bloque">
+
+           <section class="bloque">
             <h2>Lo más vendido</h2>
-            <div class="tarjetas">
-
-                <div class="tarjeta destacada">
+             <div class="tarjetas">
+                  <div class="tarjeta destacada">
                     <span class="etiqueta">★ Destacado</span>
-                    <img src="https://static.bershka.net/assets/public/d1d4/7e1c/1a3e42e5bc4f/4ae99b749ea7/04125732462-a4o/04125732462-a4o.jpg?ts=1793718344840&w=750" alt="Sudadera con capucha Stellar azul marino">
-                    <h4>Sudadera con capucha Stellar azul marino</h4>
+                      <img src="https://static.bershka.net/assets/public/d1d4/7e1c/1a3e42e5bc4f/4ae99b749ea7/04125732462-a4o/04125732462-a4o.jpg?ts=1793718344840&w=750" alt="Sudadera con capucha Stellar azul marino">
+
+	                <h4>Sudadera con capucha Stellar azul marino</h4>
                     <p class="tipo">Sudadera</p>
-                    <p class="estrellas">★★★★★</p>
+                   <p class="estrellas">★★★★★</p>
                     <p class="precio">24,99 €</p>
-                    <div class="botones">
-                        <a href="paginas/Sudadera.html" class="boton oscuro">Ver más</a>
-                        <a href="paginas/comprar/sudadera-con-capucha-stellar-azul-marino.html" class="boton">Comprar</a>
+                   <div class="botones">
+                      <a href="paginas/Sudadera.html" class="boton oscuro">Ver más</a>
+                          <a href="paginas/comprar/sudadera-con-capucha-stellar-azul-marino.html" class="boton">Comprar</a>
                     </div>
-                </div>
+               </div>
 
-                <div class="tarjeta destacada">
+                  <div class="tarjeta destacada">
                     <span class="etiqueta">★ Destacado</span>
-                    <img src="https://static.bershka.net/assets/public/8c85/f770/c45141e8a802/2b6bc65cd4d5/02882352428-a4o/02882352428-a4o.jpg?ts=1782806734690&w=750" alt="Jeans baggy azul lavado">
+	                <img src="https://static.bershka.net/assets/public/8c85/f770/c45141e8a802/2b6bc65cd4d5/02882352428-a4o/02882352428-a4o.jpg?ts=1782806734690&w=750" alt="Jeans baggy azul lavado">
+
+
                     <h4>Jeans baggy azul lavado</h4>
-                    <p class="tipo">Pantalón vaquero</p>
-                    <p class="estrellas">★★★★★</p>
+                 <p class="tipo">Pantalón vaquero</p>
+                      <p class="estrellas">★★★★★</p>
                     <p class="precio">19,99 €</p>
                     <div class="botones">
-                        <a href="paginas/Vaqueros.html" class="boton oscuro">Ver más</a>
-                        <a href="paginas/comprar/jeans-baggy-azul-lavado.html" class="boton">Comprar</a>
-                    </div>
+                          <a href="paginas/Vaqueros.html" class="boton oscuro">Ver más</a>
+                          <a href="paginas/comprar/jeans-baggy-azul-lavado.html" class="boton">Comprar</a>
+                     </div>
                 </div>
 
-            </div>
-        </section>
+              </div>
+       </section>
 
-        <!-- video corto de como vestir oversize -->
+      <!-- video corto de como vestir oversize -->
         <section class="bloque video">
             <h2>Cómo llevar ropa ancha</h2>
-            <p>¿No sabes cómo llevar una camiseta oversize sin que parezca que te queda grande? En este vídeo de 5 minutos lo explican: qué talla coger y con qué combinarla.</p>
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/wFtE46JbVyE" title="Vídeo: cómo vestir camisetas oversize (moda hombre)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-            <p><a href="https://www.youtube.com/watch?v=wFtE46JbVyE" target="_blank">Verlo en YouTube</a></p>
-        </section>
+          <p>¿No sabes cómo llevar una camiseta oversize sin que parezca que te queda grande? En este vídeo de 5 minutos lo explican: qué talla coger y con qué combinarla.</p>
 
-    </main>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/wFtE46JbVyE" title="Vídeo: cómo vestir camisetas oversize (moda hombre)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <p><a href="https://www.youtube.com/watch?v=wFtE46JbVyE" target="_blank">Verlo en YouTube</a></p>
+        </section>
+            </main>
 
     <a href="#" class="subir">↑</a>
-
-    <footer>
+   <footer>
         <p>© 2026 Deakachi</p>
-    </footer>
+
+     </footer>
 
 </body>
 </html>
+
+
