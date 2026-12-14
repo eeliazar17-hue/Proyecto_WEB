@@ -41,7 +41,6 @@ Los formularios de contacto y de pedido mandan lo que escribe el cliente al corr
 - La cabecera se queda fija arriba al bajar (`position: sticky`).
 - Tallas que cambian según la prenda que eliges en el pedido (`:has()`).
 - Etiquetas en las tarjetas: Nuevo, Oferta (con el precio de antes tachado) y Destacado.
-- Valoraciones con estrellas.
 - Botón "Comprar" en todas las prendas, siempre abajo de la tarjeta aunque el nombre ocupe más.
 - Botones para saltar a cada categoría del catálogo.
 - Botón redondo para volver arriba.

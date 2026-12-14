@@ -1,200 +1,198 @@
-  /* general */
+/* general */
 html {
-       scroll-behavior: smooth;
+    scroll-behavior: smooth;
 }
+
+/* todos los elementos */
 * {
-	 margin: 0;
+    margin: 0;
     padding: 0;
- box-sizing: border-box;
+    box-sizing: border-box;
 }
 
-
-  body {
+/* el cuerpo de la pagina */
+body {
     font-family: Arial, Helvetica, sans-serif;
-   background-color: #eef1f6;
-
+    background-color: #eef1f6;
     color: #222;
-   }
+}
 
+/* los titulos */
+h1, h2, h3 {
+    font-family: "Arial Black", Arial, sans-serif;
+    text-transform: uppercase;
+}
 
- h1, h2, h3 {
-        font-family: "Arial Black", Arial, sans-serif;
-      text-transform: uppercase;
-  }
-
-    a {
+/* los enlaces */
+a {
     color: #1b3a6b;
-         transition: color 0.3s;
+    transition: color 0.3s;
 }
- a:hover {
-         color: #2c5aa0;
 
-  }
- a:active {
-	  color: #222;
- }
+/* enlace con el raton encima */
+a:hover {
+    color: #2c5aa0;
+}
 
+/* enlace al hacer clic */
+a:active {
+    color: #222;
+}
 
-
-
-  /* barra azul de arriba */
-  .anuncio {
-     background-color: #1b3a6b;
-     color: white;
-     font-size: 13px;
-
- font-weight: bold;
+/* barra azul de arriba */
+.anuncio {
+    background-color: #1b3a6b;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
     padding: 6px 10px;
-     text-align: center;
+    text-align: center;
 }
- /* separa los avisos de la barra */
+
+/* separa los avisos de la barra */
 .anuncio .separador {
     margin: 0 10px;
- }
+}
 
 /* cabecera y menu */
 header {
-   background-color: #0f1f3a;
-      display: flex;
-         justify-content: space-between;
+    background-color: #0f1f3a;
+    display: flex;
+    justify-content: space-between;
     align-items: center;
-         padding: 10px 40px;
-   position: sticky;
+    padding: 10px 40px;
+    position: sticky;
     top: 0;
-
     z-index: 10;
-  }
-
-
-  .logo {
-   display: flex;
-     align-items: center;
-       gap: 12px;
-       text-decoration: none;
-  }
-  .logo img {
-    width: 50px;
-
- }
-  .logo h1 {
-	color: white;
-     font-size: 26px;
-     letter-spacing: 3px;
-
 }
 
+/* logo y nombre juntos */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+}
 
+/* dibujo del logo */
+.logo img {
+    width: 50px;
+}
+
+/* nombre DEAKACHI */
+.logo h1 {
+    color: white;
+    font-size: 26px;
+    letter-spacing: 3px;
+}
+
+/* lista del menu */
 .menu {
-
     list-style: none;
-      display: flex;
-
+    display: flex;
     gap: 5px;
 }
 
- .menu li {
-       position: relative;
-  }
+/* cada opcion del menu */
+.menu li {
+    position: relative;
+}
 
-
-
+/* enlaces del menu */
 .menu a {
     display: block;
-  color: white;
-   text-decoration: none;
-  text-transform: uppercase;
-        font-size: 14px;
-       font-weight: bold;
-
-     padding: 10px 15px;
-       border-radius: 5px;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
     transition: background-color 0.3s;
 }
 
-
+/* opcion con el raton encima */
 .menu a:hover {
-      background-color: #1b3a6b;
-      color: white;
+    background-color: #1b3a6b;
+    color: white;
 }
 
+/* opcion al hacer clic */
 .menu a:active {
- background-color: #2c5aa0;
-  }
-
-
-.menu .activo {
-   border-bottom: 3px solid #7fa8e0;
+    background-color: #2c5aa0;
 }
 
+/* la pagina en la que estas */
+.menu .activo {
+    border-bottom: 3px solid #7fa8e0;
+}
 
-
-
-
+/* el contenido de la pagina */
 main {
     max-width: 1100px;
-	 margin: 0 auto;
-      padding: 30px 20px;
-
+    margin: 0 auto;
+    padding: 30px 20px;
 }
-  /* carrusel de la portada: solo css, las fotos van pasando solas */
 
- .carrusel {
-     position: relative;
-      max-width: 1100px;
-  height: 520px;
-     margin: 30px auto 0;
-     overflow: hidden;
+/* carrusel de la portada: solo css, las fotos van pasando solas */
+.carrusel {
+    position: relative;
+    max-width: 1100px;
+    height: 520px;
+    margin: 30px auto 0;
+    overflow: hidden;
     background-color: #f4f4f6;
-
     z-index: 0; /* asi las fotos no se ponen encima de la cabecera */
-  }
+}
 
 /* DK enorme detras de las fotos */
- .fondo-dk {
+.fondo-dk {
     position: absolute;
-      top: 0;
-   left: 0;
+    top: 0;
+    left: 0;
     width: 100%;
-     height: 100%;
+    height: 100%;
     display: flex;
-  align-items: center;
-     justify-content: center;
+    align-items: center;
+    justify-content: center;
     font-family: "Arial Black", Arial, sans-serif;
-      font-weight: 900;
-   font-size: 400px;
+    font-weight: 900;
+    font-size: 400px;
     letter-spacing: -15px;
-     color: black;
+    color: black;
     z-index: 0;
 }
 
- .foto {
-      position: absolute;
-     top: 50%;
-  left: 50%;
-	  width: 300px;
-      height: 385px;
+/* cada foto del carrusel */
+.foto {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 300px;
+    height: 385px;
     z-index: 1;
-     animation: girar 21s ease-in-out infinite;
- }
-
-.foto img {
-          width: 100%;
-     height: 100%;
-      object-fit: cover;
-  display: block;
+    animation: girar 21s ease-in-out infinite;
 }
 
-/* cada foto empieza en un sitio distinto */
+/* la imagen de cada foto */
+.foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* radios escondidos para las flechas */
 .carrusel input { display: none; }
 
 /* caja con las fotos, encima de las letras DK */
- .fotos {
+.fotos {
     position: absolute;
-     top: 0;
-   left: 0;
+    top: 0;
+    left: 0;
     width: 100%;
-     height: 100%;
-   z-index: 1;
+    height: 100%;
+    z-index: 1;
 }
 
 /* al empezar (sin tocar flechas) */
@@ -244,906 +242,1022 @@ main {
 #pos5:checked ~ .fotos .foto:nth-child(5) { animation-delay: -3.5s; }
 #pos5:checked ~ .fotos .foto:nth-child(6) { animation-delay: 0s; }
 
- /* flechas */
+/* flechas */
 .flecha {
-          display: none;
-     position: absolute;
+    display: none;
+    position: absolute;
     top: 50%;
-      transform: translateY(-50%);
+    transform: translateY(-50%);
     width: 44px;
-	height: 44px;
+    height: 44px;
     border-radius: 50%;
-        background-color: rgba(255, 255, 255, 0.85);
-      color: #222;
-       font-size: 28px;
-         line-height: 42px;
-      text-align: center;
-  cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.85);
+    color: #222;
+    font-size: 28px;
+    line-height: 42px;
+    text-align: center;
+    cursor: pointer;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
     transition: background-color 0.2s, color 0.2s;
-     z-index: 20;
-  }
-.izq { left: 16px; }
-.der { right: 16px; }
-  /* solo se ven las flechas del radio marcado */
+    z-index: 20;
+}
+
+.izq { left: 16px; } /* flecha izquierda, pegada a la izquierda */
+.der { right: 16px; } /* flecha derecha, pegada a la derecha */
+
+/* solo se ven las flechas del radio marcado */
 #pos0:checked ~ .flechas .a0,
 #pos1:checked ~ .flechas .a1,
 #pos2:checked ~ .flechas .a2,
 #pos3:checked ~ .flechas .a3,
 #pos4:checked ~ .flechas .a4,
 #pos5:checked ~ .flechas .a5 {
-         display: block;
+    display: block;
 }
+
+/* flecha con el raton encima */
 .flecha:hover {
     background-color: white;
-      color: #1b3a6b;
-  }
+    color: #1b3a6b;
+}
+
+/* flecha al hacer clic */
 .flecha:active {
     background-color: #1b3a6b;
-      color: white;
- }
+    color: white;
+}
 
 /* se para al poner el raton encima */
-  .carrusel:hover .foto {
+.carrusel:hover .foto {
     animation-play-state: paused;
 }
 
 /* la vuelta que dan las fotos */
 @keyframes girar {
-  0%, 12.86% {
-    transform: translate(-50%, -50%) translateX(0) scale(1);
-      opacity: 1; z-index: 5;
-  }
-   16.67%, 29.52% {
-    transform: translate(-50%, -50%) translateX(-260px) scale(0.8);
-    opacity: 0.7; z-index: 4;
- }
-  33.33%, 46.19% {
-     transform: translate(-50%, -50%) translateX(-520px) scale(0.65);
-    opacity: 0.4; z-index: 3;
-  }
-  50% {
-    transform: translate(-50%, -50%) translateX(-780px) scale(0.5);
-      opacity: 0; z-index: 1;
-  }
-   50.01%, 62.86% {
-    transform: translate(-50%, -50%) translateX(780px) scale(0.5);
-    opacity: 0; z-index: 1;
- }
-  66.67%, 79.52% {
-    transform: translate(-50%, -50%) translateX(520px) scale(0.65);
-     opacity: 0.4; z-index: 3;
-  }
-  83.33%, 96.19% {
-    transform: translate(-50%, -50%) translateX(260px) scale(0.8);
-    opacity: 0.7; z-index: 4;
-  }
-   100% {
-    transform: translate(-50%, -50%) translateX(0) scale(1);
-      opacity: 1; z-index: 5;
-  }
+    /* foto en el centro */
+    0%, 12.86% {
+        transform: translate(-50%, -50%) translateX(0) scale(1);
+        opacity: 1;
+        z-index: 5;
+    }
+
+    /* un paso a la izquierda */
+    16.67%, 29.52% {
+        transform: translate(-50%, -50%) translateX(-260px) scale(0.8);
+        opacity: 0.7;
+        z-index: 4;
+    }
+
+    /* dos pasos a la izquierda */
+    33.33%, 46.19% {
+        transform: translate(-50%, -50%) translateX(-520px) scale(0.65);
+        opacity: 0.4;
+        z-index: 3;
+    }
+
+    /* se sale por la izquierda */
+    50% {
+        transform: translate(-50%, -50%) translateX(-780px) scale(0.5);
+        opacity: 0;
+        z-index: 1;
+    }
+
+    /* salta a la derecha sin verse */
+    50.01%, 62.86% {
+        transform: translate(-50%, -50%) translateX(780px) scale(0.5);
+        opacity: 0;
+        z-index: 1;
+    }
+
+    /* entra por la derecha */
+    66.67%, 79.52% {
+        transform: translate(-50%, -50%) translateX(520px) scale(0.65);
+        opacity: 0.4;
+        z-index: 3;
+    }
+
+    /* casi en el centro */
+    83.33%, 96.19% {
+        transform: translate(-50%, -50%) translateX(260px) scale(0.8);
+        opacity: 0.7;
+        z-index: 4;
+    }
+
+    /* otra vez en el centro */
+    100% {
+        transform: translate(-50%, -50%) translateX(0) scale(1);
+        opacity: 1;
+        z-index: 5;
+    }
 }
+
 /* lo mismo para el movil */
 @keyframes girar-movil {
-  0%, 12.86% {
-    transform: translate(-50%, -50%) translateX(0) scale(1);
-      opacity: 1; z-index: 5;
-  }
-   16.67%, 29.52% {
-    transform: translate(-50%, -50%) translateX(-170px) scale(0.8);
-    opacity: 0.7; z-index: 4;
- }
-  33.33%, 46.19% {
-     transform: translate(-50%, -50%) translateX(-340px) scale(0.65);
-    opacity: 0.4; z-index: 3;
-  }
-  50% {
-    transform: translate(-50%, -50%) translateX(-510px) scale(0.5);
-      opacity: 0; z-index: 1;
-  }
-   50.01%, 62.86% {
-    transform: translate(-50%, -50%) translateX(510px) scale(0.5);
-    opacity: 0; z-index: 1;
- }
-  66.67%, 79.52% {
-    transform: translate(-50%, -50%) translateX(340px) scale(0.65);
-     opacity: 0.4; z-index: 3;
-  }
-  83.33%, 96.19% {
-    transform: translate(-50%, -50%) translateX(170px) scale(0.8);
-    opacity: 0.7; z-index: 4;
-  }
-   100% {
-    transform: translate(-50%, -50%) translateX(0) scale(1);
-      opacity: 1; z-index: 5;
-  }
+    0%, 12.86% {
+        transform: translate(-50%, -50%) translateX(0) scale(1);
+        opacity: 1;
+        z-index: 5;
+    }
+
+    16.67%, 29.52% {
+        transform: translate(-50%, -50%) translateX(-170px) scale(0.8);
+        opacity: 0.7;
+        z-index: 4;
+    }
+
+    33.33%, 46.19% {
+        transform: translate(-50%, -50%) translateX(-340px) scale(0.65);
+        opacity: 0.4;
+        z-index: 3;
+    }
+
+    50% {
+        transform: translate(-50%, -50%) translateX(-510px) scale(0.5);
+        opacity: 0;
+        z-index: 1;
+    }
+
+    50.01%, 62.86% {
+        transform: translate(-50%, -50%) translateX(510px) scale(0.5);
+        opacity: 0;
+        z-index: 1;
+    }
+
+    66.67%, 79.52% {
+        transform: translate(-50%, -50%) translateX(340px) scale(0.65);
+        opacity: 0.4;
+        z-index: 3;
+    }
+
+    83.33%, 96.19% {
+        transform: translate(-50%, -50%) translateX(170px) scale(0.8);
+        opacity: 0.7;
+        z-index: 4;
+    }
+
+    100% {
+        transform: translate(-50%, -50%) translateX(0) scale(1);
+        opacity: 1;
+        z-index: 5;
+    }
 }
 
-   .titulo-pagina {
-  text-align: center;
+/* titulo de arriba de cada pagina */
+.titulo-pagina {
+    text-align: center;
     margin-bottom: 10px;
- }
-  .titulo-pagina h2 { font-size: 36px; }
- .titulo-pagina p { color: #666; margin-top: 8px; }
+}
 
- /* botones */
-  .boton {
-         display: inline-block;
+.titulo-pagina h2 { font-size: 36px; } /* titulo grande */
+
+/* texto gris debajo del titulo */
+.titulo-pagina p {
+    color: #666;
+    margin-top: 8px;
+}
+
+/* botones */
+.boton {
+    display: inline-block;
     background-color: #1b3a6b;
     color: white;
- padding: 12px 25px;
-
+    padding: 12px 25px;
     border: none;
-     border-radius:25px;
+    border-radius: 25px;
     font-size: 15px;
- font-weight: bold;
-       text-decoration: none;
-       cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
     transition: background-color 0.3s, transform 0.2s;
- }
-  .boton:hover {
- background-color: #0f1f3a;
-    color: white;
- }
+}
 
-  .boton:active {
+/* boton con el raton encima */
+.boton:hover {
+    background-color: #0f1f3a;
+    color: white;
+}
+
+/* boton al hacer clic */
+.boton:active {
     background-color: #2c5aa0;
     color: white;
     transform: scale(0.97);
 }
 
-
-  /* boton negro para lo que no es comprar */
+/* boton negro para lo que no es comprar */
 .oscuro { background-color: #0f1f3a; }
-  .oscuro:hover { background-color: #2c5aa0; }
- .bloque {
+.oscuro:hover { background-color: #2c5aa0; } /* boton oscuro con el raton encima */
+
+/* cajas blancas de contenido */
+.bloque {
     background-color: white;
     padding: 30px;
-
     margin-top: 30px;
-   border-radius: 10px;
-  }
-
-
-   .bloque h2 {
-     margin-bottom: 15px;
-
+    border-radius: 10px;
 }
-.bloque h3 { margin-bottom: 15px; }
 
+/* titulos de las cajas */
+.bloque h2 {
+    margin-bottom: 15px;
+}
+
+.bloque h3 { margin-bottom: 15px; } /* subtitulos con espacio debajo */
+
+/* parrafos de las cajas */
 .bloque p {
-     line-height: 1.6;
+    line-height: 1.6;
 }
 
-
+/* listas de las cajas */
 .bloque ul, .bloque ol {
-       margin: 10px 0 15px 25px;
-      line-height: 1.8;
-  }
-  /* cajas del inicio */
-
-    .accesos {
-    display: flex;
-  flex-wrap: wrap;
-
-    gap: 20px;
-       margin-top: 30px;
+    margin: 10px 0 15px 25px;
+    line-height: 1.8;
 }
+
+/* cajas del inicio */
+.accesos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+/* cada caja del inicio */
 .caja {
     flex: 1;
-
     min-width: 250px;
-        background-color: #0f1f3a;
-   color: white;
-  padding: 25px;
-       border-radius: 10px;
-      border-bottom: 5px solid #7fa8e0;
-   text-decoration: none;
-     transition: background-color 0.3s, transform 0.3s;
-}
-
-
-
-
-    /* sube un poco al pasar el raton */
-  .caja:hover {
+    background-color: #0f1f3a;
     color: white;
-     background-color: #1b3a6b;
-     transform: translateY(-4px);
+    padding: 25px;
+    border-radius: 10px;
+    border-bottom: 5px solid #7fa8e0;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.3s;
 }
 
+/* sube un poco al pasar el raton */
+.caja:hover {
+    color: white;
+    background-color: #1b3a6b;
+    transform: translateY(-4px);
+}
 
-
+/* caja al hacer clic */
 .caja:active {
-       color: white;
-   background-color: #1b3a6b;
-  }
+    color: white;
+    background-color: #1b3a6b;
+}
 
- .caja h3 {
-      color: #7fa8e0;
-    margin-bottom:10px;
-    }
-
+/* titulo de la caja */
+.caja h3 {
+    color: #7fa8e0;
+    margin-bottom: 10px;
+}
 
 /* tarjetas de las prendas */
-  .tarjetas {
-   display: flex;
-         flex-wrap: wrap;
-      justify-content: center;
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 25px;
-  }
-
-  .tarjeta {
-	width: 230px;
-         background-color: #fff;
-    border-radius: 10px;
-     overflow: hidden;
-    position: relative;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
-
-
-	display: flex;
-      flex-direction: column;
-   }
-.tarjeta img {
-
-
- width: 100%;
-      height: 300px;
-    object-fit: cover;
- display: block;
-      background-color: #ddd;
-  }
-
-  .tarjeta h4 {
-    font-size: 15px;
-     margin: 12px 12px 5px 12px;
 }
 
+/* tarjeta de cada prenda */
+.tarjeta {
+    width: 230px;
+    background-color: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+}
 
- .tarjeta p {
+/* foto de la prenda */
+.tarjeta img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    background-color: #ddd;
+}
+
+/* nombre de la prenda */
+.tarjeta h4 {
+    font-size: 15px;
+    margin: 12px 12px 5px 12px;
+}
+
+/* textos de la tarjeta */
+.tarjeta p {
     font-size: 14px;
-  margin: 0 12px 6px 12px;
- }
- .tipo{color: #777;}
+    margin: 0 12px 6px 12px;
+}
 
-  .estrellas {
-    color: #f5a623;
-    letter-spacing: 2px;
- }
- .tarjeta .precio {
+.tipo { color: #777; } /* tipo de prenda en gris */
+
+/* precio de la tarjeta */
+.tarjeta .precio {
     font-size: 17px;
-      font-weight: bold;
- margin-bottom: 14px;
-  }
+    font-weight: bold;
+    margin-bottom: 14px;
+}
 
+/* precio de antes, tachado */
 del {
-    color:#999;
- font-weight: normal;
+    color: #999;
+    font-weight: normal;
     font-size: 14px;
- }
- .rebajado { color: #d93a3a; }
- /* margin-top auto para que el boton quede siempre abajo */
+}
+
+.rebajado { color: #d93a3a; } /* precio rebajado en rojo */
+
+/* margin-top auto para que el boton quede siempre abajo */
 .tarjeta .boton {
-      margin: auto 12px 14px 12px;
-       padding: 8px 18px;
-       font-size: 14px;
-   text-align: center;
-  }
+    margin: auto 12px 14px 12px;
+    padding: 8px 18px;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* fila con dos botones */
 .botones {
     display: flex;
     gap: 8px;
-   margin: auto 12px 14px 12px;
-  }
+    margin: auto 12px 14px 12px;
+}
 
-
-     .botones .boton {
+/* cada boton de la fila */
+.botones .boton {
     flex: 1;
-  margin: 0;
-   padding: 8px 5px;
- }
+    margin: 0;
+    padding: 8px 5px;
+}
+
+/* tarjeta destacada con borde azul */
 .destacada {
-     border: 3px solid #1b3a6b;
+    border: 3px solid #1b3a6b;
 }
 
- .etiqueta {
-
+/* etiqueta encima de la foto */
+.etiqueta {
     position: absolute;
-	top: 10px;
-     left: 10px;
-      background-color: #1b3a6b;
+    top: 10px;
+    left: 10px;
+    background-color: #1b3a6b;
     color: white;
-       font-size: 12px;
-   font-weight: bold;
+    font-size: 12px;
+    font-weight: bold;
     text-transform: uppercase;
-         padding: 4px 8px;
-     border-radius: 4px;
+    padding: 4px 8px;
+    border-radius: 4px;
 }
-  .nuevo {background-color: #3d7bd9;}
-  .oferta { background-color: #d93a3a; }
 
-  /* catalogo */
- .indice {
-      text-align: center;
-  margin: 20px 0 10px 0;
-  }
+.nuevo { background-color: #3d7bd9; } /* etiqueta Nuevo en azul */
+.oferta { background-color: #d93a3a; } /* etiqueta de oferta en rojo */
+
+/* catalogo */
+.indice {
+    text-align: center;
+    margin: 20px 0 10px 0;
+}
+
+/* cada boton de categoria */
 .indice a {
     display: inline-block;
-	margin: 5px;
-        padding: 8px 18px;
-  border: 2px solid #0f1f3a;
-
-      border-radius: 20px;
-     color: #0f1f3a;
-
-	     font-weight: bold;
-      text-decoration: none;
+    margin: 5px;
+    padding: 8px 18px;
+    border: 2px solid #0f1f3a;
+    border-radius: 20px;
+    color: #0f1f3a;
+    font-weight: bold;
+    text-decoration: none;
     transition: background-color 0.3s, color 0.3s;
- }
-
-   .indice a:hover {
-        background-color: #0f1f3a;
-      color: white;
- }
-
-
-.indice a:active {
-     background-color: #1b3a6b;
-    border-color: #1b3a6b;
-    color: white;
-    }
-
-
- .categoria {
-      scroll-margin-top: 90px;
-
-  }
-
-  .categoria h3 {
-      border-left: 6px solid #1b3a6b;
-     padding-left: 10px;
-        margin: 40px 0 20px 0;
-      font-size: 24px;
 }
 
+/* categoria con el raton encima */
+.indice a:hover {
+    background-color: #0f1f3a;
+    color: white;
+}
+
+/* categoria al hacer clic */
+.indice a:active {
+    background-color: #1b3a6b;
+    border-color: #1b3a6b;
+    color: white;
+}
+
+/* cada seccion del catalogo */
+.categoria {
+    scroll-margin-top: 90px;
+}
+
+/* titulo de cada seccion */
+.categoria h3 {
+    border-left: 6px solid #1b3a6b;
+    padding-left: 10px;
+    margin: 40px 0 20px 0;
+    font-size: 24px;
+}
 
 /* paginas de detalle */
 .detalle {
-         display: flex;
-   gap: 40px;
-     background-color: white;
-      padding: 30px;
-       border-radius: 10px;
- }
+    display: flex;
+    gap: 40px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+}
 
-
+/* foto grande de la prenda */
 .detalle img {
-   width: 400px;
-	border-radius: 10px;
-         object-fit: cover;
+    width: 400px;
+    border-radius: 10px;
+    object-fit: cover;
 }
 
+.info h2 { font-size: 28px; } /* nombre de la prenda */
 
-
- .info h2 { font-size: 28px; }
-  .info .precio {
+/* precio en la pagina de detalle */
+.info .precio {
     color: #1b3a6b;
-     font-size: 28px;
-       font-weight: bold;
-       margin: 10px 0;
-  }
-
- .info p {
-     line-height: 1.6;
- margin-bottom: 10px;
- }
-
- .info ul {
-    margin: 10px 0 25px 25px;
-     line-height: 1.8;
-  }
- .info .boton { margin-bottom: 8px; }
-
-  /* tablas */
- table {
-      width: 100%;
-  border-collapse: collapse;
-     text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 10px 0;
 }
+
+/* parrafos de la info */
+.info p {
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* lista de caracteristicas */
+.info ul {
+    margin: 10px 0 25px 25px;
+    line-height: 1.8;
+}
+
+.info .boton { margin-bottom: 8px; } /* botones con espacio debajo */
+
+/* tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+/* titulo de la tabla */
 caption {
-      text-align: left;
-
-
+    text-align: left;
     color: #666;
     margin-bottom: 10px;
-   }
+}
 
- thead {
+/* fila de cabecera */
+thead {
     background-color: #0f1f3a;
     color: white;
-  }
+}
+
+/* celdas */
 th, td {
-     padding: 12px;
-  }
+    padding: 12px;
+}
+
+/* filas */
 tbody tr {
     border-bottom: 1px solid #ddd;
     transition: background-color 0.2s;
- }
- tbody tr:nth-child(even) {
+}
+
+/* filas pares de otro color */
+tbody tr:nth-child(even) {
     background-color: #eef1f6;
 }
 
-     tbody tr:hover {
- background-color: #dce6f2;
+/* fila con el raton encima */
+tbody tr:hover {
+    background-color: #dce6f2;
 }
+
+/* pie de la tabla */
 tfoot {
- background-color: #1b3a6b;
-      color: white;
+    background-color: #1b3a6b;
+    color: white;
     font-size: 14px;
-      font-weight: bold;
-  }
+    font-weight: bold;
+}
 
 /* video del inicio */
-
-
-  .video {
+.video {
     text-align: center;
-   }
-.video p { margin-bottom: 15px; }
+}
 
- iframe {
+.video p { margin-bottom: 15px; } /* texto encima del video */
 
-
-       width: 100%;
-     max-width: 560px;
+/* videos de YouTube */
+iframe {
+    width: 100%;
+    max-width: 560px;
     height: 315px;
-      border: none;
+    border: none;
     border-radius: 10px;
 }
-  /* espacio de arriba (antes era un br) */
+
+/* espacio de arriba (antes era un br) */
 .con-espacio {
-     margin-top: 20px;
+    margin-top: 20px;
 }
 
-  /* contacto y pedido */
+/* contacto y pedido */
+.contacto, .pedido {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 30px;
+}
 
-  .contacto, .pedido {
-         display: flex;
-
-
-         flex-wrap: wrap;
-     gap: 30px;
-	margin-top: 30px;
-  }
-
+/* recuadro oscuro con la info */
 .datos {
-     flex: 1;
-         min-width: 250px;
-  background-color: #0f1f3a;
-   color: white;
-
+    flex: 1;
+    min-width: 250px;
+    background-color: #0f1f3a;
+    color: white;
     padding: 25px;
-   border-radius: 10px;
+    border-radius: 10px;
     line-height: 1.7;
-  }
-  .datos h3 {
-      color: #7fa8e0;
-	 margin: 15px 0 5px 0;
- }
-  .datos h3:first-child { margin-top: 0; }
+}
 
+/* titulos del recuadro */
+.datos h3 {
+    color: #7fa8e0;
+    margin: 15px 0 5px 0;
+}
 
-  .datos ol { margin-left: 20px; }
+.datos h3:first-child { margin-top: 0; } /* el primer titulo sin espacio arriba */
+.datos ol { margin-left: 20px; } /* lista numerada con sangria */
 
- /* enlaces dentro del recuadro oscuro, en azul claro para que se lean */
+/* enlaces dentro del recuadro oscuro, en azul claro para que se lean */
 .datos a { color: #7fa8e0; }
-.datos a:hover { color: white; }
+.datos a:hover { color: white; } /* enlace en blanco con el raton encima */
 
 /* contacto: cajitas arriba y el formulario debajo */
- .contacto { flex-direction: column; align-items: center; }
+.contacto {
+    flex-direction: column;
+    align-items: center;
+}
+
+/* fila de cajitas de contacto */
 .info-contacto {
     display: flex;
-      flex-wrap: wrap;
-   gap: 20px;
+    flex-wrap: wrap;
+    gap: 20px;
     width: 100%;
 }
- .info-caja {
-     flex: 1;
-   min-width: 220px;
-    background-color: #0f1f3a;
-     color: white;
-   padding: 22px;
-    border-radius: 10px;
-     line-height: 1.7;
- }
-.info-caja .icono {
-     font-size: 30px;
-}
-  .info-caja h3 {
-    color: #7fa8e0;
-     margin: 5px 0;
-}
- .info-caja ol { margin-left: 20px; }
-.info-caja a { color: #7fa8e0; }
-  .info-caja a:hover { color: white; }
 
+/* cada cajita de contacto */
+.info-caja {
+    flex: 1;
+    min-width: 220px;
+    background-color: #0f1f3a;
+    color: white;
+    padding: 22px;
+    border-radius: 10px;
+    line-height: 1.7;
+}
+
+/* emoji grande */
+.info-caja .icono {
+    font-size: 30px;
+}
+
+/* titulo de la cajita */
+.info-caja h3 {
+    color: #7fa8e0;
+    margin: 5px 0;
+}
+
+.info-caja ol { margin-left: 20px; } /* lista numerada con sangria */
+.info-caja a { color: #7fa8e0; } /* enlaces en azul claro */
+.info-caja a:hover { color: white; } /* enlace en blanco con el raton encima */
+
+/* zona del formulario de contacto */
 .form-contacto {
     width: 100%;
-     max-width: 700px;
-}
- .form-contacto h3 {
-     color: #1b3a6b;
-   margin-bottom: 15px;
+    max-width: 700px;
 }
 
-  form {
+/* titulo del formulario */
+.form-contacto h3 {
+    color: #1b3a6b;
+    margin-bottom: 15px;
+}
+
+/* caja blanca de los formularios */
+form {
     flex: 2;
-  min-width: 300px;
+    min-width: 300px;
     background-color: white;
     padding: 25px;
     border-radius: 10px;
- }
-  .campo {
+}
+
+/* cada campo */
+.campo {
     margin-bottom: 18px;
-  }
- /* dos campos en la misma linea */
- .fila {
-     display: flex;
-       gap: 15px;
 }
-  .fila .campo { flex: 1; }
- /* campo trampa para los bots, no se ve */
-  .oculto { display: none; }
+
+/* dos campos en la misma linea */
+.fila {
+    display: flex;
+    gap: 15px;
+}
+
+.fila .campo { flex: 1; } /* los campos de la fila miden igual */
+
+/* campo trampa para los bots, no se ve */
+.oculto { display: none; }
+
 /* paginas de comprar una prenda */
- .prenda-elegida img {
+.prenda-elegida img {
     width: 100%;
-      height: 320px;
-     object-fit: cover;
-     border-radius: 8px;
-       background-color: #ddd;
- margin-bottom: 12px;
- }
+    height: 320px;
+    object-fit: cover;
+    border-radius: 8px;
+    background-color: #ddd;
+    margin-bottom: 12px;
+}
+
+/* nombre de la prenda */
 .nombre-prenda {
- font-size: 18px;
-         font-weight: bold;
+    font-size: 18px;
+    font-weight: bold;
 }
 
+/* precio de la prenda */
 .precio-prenda {
-       color: #1b3a6b;
+    color: #1b3a6b;
     font-size: 24px;
-	font-weight: bold;
+    font-weight: bold;
     margin: 5px 0 10px 0;
-
-
- }
-/* pestañas de envio a domicilio o punto de entrega */
-  .pestanas {
-	display: flex;
-    gap: 6px;
-     background-color: #eee;
-     padding: 5px;
-    border-radius: 12px;
-  margin-bottom: 15px;
 }
-.pestana {
 
-       flex: 1;
-     text-align: center;
+/* pestañas de envio a domicilio o punto de entrega */
+.pestanas {
+    display: flex;
+    gap: 6px;
+    background-color: #eee;
+    padding: 5px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+/* cada pestaña */
+.pestana {
+    flex: 1;
+    text-align: center;
     font-weight: normal;
-      padding: 12px 8px;
-     margin: 0;
+    padding: 12px 8px;
+    margin: 0;
     border-radius: 9px;
     cursor: pointer;
-   line-height: 1.6;
+    line-height: 1.6;
+}
 
+.pestana input { display: none; } /* esconde el radio */
 
-  }
-.pestana input { display: none; }
-
-
+/* pestaña elegida */
 .pestana:has(input:checked) {
-
     background-color: white;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
-  }
+}
+
 /* cuadro de resumen como el de las tiendas */
 .resumen {
-       border: 1px solid #ddd;
-     border-radius: 12px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
     margin-bottom: 18px;
 }
-    .linea {
-       display: flex;
 
-
-      gap: 20px;
+/* cada linea del resumen */
+.linea {
+    display: flex;
+    gap: 20px;
     padding: 18px;
     border-bottom: 1px solid #ddd;
-  }
- .linea:last-child { border-bottom: none; }
+}
 
- .linea-titulo {
+.linea:last-child { border-bottom: none; } /* la ultima sin raya */
 
-      width: 80px;
+/* titulo gris de la linea */
+.linea-titulo {
+    width: 80px;
     flex-shrink: 0;
     color: #777;
-  }
-.linea-contenido { flex: 1; }
- .linea-contenido small { display: block; margin: 4px 0 10px 0; }
-  .linea-contenido .fila { margin-top: 10px; }
- .linea-contenido .campo { margin-bottom: 0; }
-
- /* lo que sale segun lo que eliges */
-form .solo-punto { display: none; }
-form:has(input[value="Punto de entrega"]:checked) .solo-domicilio { display: none; }
-form:has(input[value="Punto de entrega"]:checked) .solo-punto { display: block; }
-
-
- /* en comprar: se ve el formulario de paypal o el de contra reembolso */
-  .compra {
-         flex: 2;
-     min-width: 300px;
 }
 
+.linea-contenido { flex: 1; } /* contenido, ocupa el resto */
 
+/* notas pequeñas en su linea */
+.linea-contenido small {
+    display: block;
+    margin: 4px 0 10px 0;
+}
 
-.form-reembolso { display: none; }
- .form-banco { display: none; }
- .compra:has(#pago-reembolso:checked) .form-paypal { display: none; }
- .compra:has(#pago-reembolso:checked) .form-reembolso { display: block; }
-  .compra:has(#pago-banco:checked) .form-paypal { display: none; }
-.compra:has(#pago-banco:checked) .form-banco { display: block; }
+.linea-contenido .fila { margin-top: 10px; } /* espacio encima de la fila */
+.linea-contenido .campo { margin-bottom: 0; } /* sin espacio debajo */
 
- /* aviso de que el pago con tarjeta es de mentira */
+/* lo que sale segun lo que eliges */
+form .solo-punto { display: none; }
+form:has(input[value="Punto de entrega"]:checked) .solo-domicilio { display: none; } /* con punto de entrega quita lo de domicilio */
+form:has(input[value="Punto de entrega"]:checked) .solo-punto { display: block; } /* y enseña lo del punto de entrega */
+
+/* en comprar: se ve el formulario de paypal o el de contra reembolso */
+.compra {
+    flex: 2;
+    min-width: 300px;
+}
+
+.form-reembolso { display: none; } /* reembolso oculto al principio */
+.form-banco { display: none; } /* tarjeta oculta al principio */
+.compra:has(#pago-reembolso:checked) .form-paypal { display: none; } /* con reembolso quita paypal */
+.compra:has(#pago-reembolso:checked) .form-reembolso { display: block; } /* y enseña el de reembolso */
+.compra:has(#pago-banco:checked) .form-paypal { display: none; } /* con tarjeta quita paypal */
+.compra:has(#pago-banco:checked) .form-banco { display: block; } /* y enseña el de tarjeta */
+
+/* aviso de que el pago con tarjeta es de mentira */
 .aviso-prueba {
     background-color: #fff4d6;
-     border-radius: 8px;
-   padding: 10px;
+    border-radius: 8px;
+    padding: 10px;
     font-size: 14px;
 }
 
-
+/* boton grande de pagar */
 .boton-grande {
     width: 100%;
-     padding: 16px;
+    padding: 16px;
     font-size: 17px;
-  border-radius: 10px;
+    border-radius: 10px;
 }
-  /* tallas: solo salen las de la prenda que eliges */
+
+/* tallas: solo salen las de la prenda que eliges */
 .tallas-arriba, .tallas-pantalon, .tallas-calzado, .tallas-unica {
-     display: none;
-
-
+    display: none;
 }
+
+/* texto de elige prenda */
 .elige-prenda {
- color: #888;
+    color: #888;
     font-size: 14px;
- }
+}
 
+form:has(.arriba option:checked) .tallas-arriba { display: block; } /* prenda de arriba: salen XS-XL */
+form:has(.abajo option:checked) .tallas-pantalon { display: block; } /* pantalon: salen 36-44 */
+form:has(.pies option:checked) .tallas-calzado { display: block; } /* calzado: salen 39-45 */
+form:has(.unica option:checked) .tallas-unica { display: block; } /* accesorio: sale talla unica */
 
-form:has(.arriba option:checked) .tallas-arriba { display: block; }
-form:has(.abajo option:checked) .tallas-pantalon { display: block; }
- form:has(.pies option:checked) .tallas-calzado { display: block; }
-form:has(.unica option:checked) .tallas-unica { display: block; }
+/* cuando ya has elegido prenda se quita el texto */
+form:has(.arriba option:checked) .elige-prenda,
+form:has(.abajo option:checked) .elige-prenda,
+form:has(.pies option:checked) .elige-prenda,
+form:has(.unica option:checked) .elige-prenda {
+    display: none;
+}
 
-
- form:has(.arriba option:checked) .elige-prenda,
-
-  form:has(.abajo option:checked) .elige-prenda,
- form:has(.pies option:checked) .elige-prenda,
-  form:has(.unica option:checked) .elige-prenda {
-      display: none;
- }
+/* textos de los campos */
 label {
     display: block;
     font-weight: bold;
     margin-bottom: 6px;
- }
+}
 
-
-
+/* cajas para escribir y listas */
 input[type="text"], input[type="email"], input[type="tel"], input[type="date"], input[type="number"], select, textarea {
     transition: border-color 0.3s, box-shadow 0.3s;
-      width: 100%;
-       padding: 10px;
+    width: 100%;
+    padding: 10px;
     border: 2px solid #ccc;
     border-radius: 5px;
-   font-family: Arial, Helvetica, sans-serif;
-     font-size: 15px;
-
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
 }
+
+/* listas desplegables */
 select {
     background-color: white;
     cursor: pointer;
- }
-  textarea { resize: vertical; }
+}
+
+textarea { resize: vertical; } /* caja de comentarios */
+
+/* textos pequeños de ayuda */
 small {
     color: #888;
 }
 
-
-
+/* opciones en la misma linea */
 .opciones label {
-     display: inline-block;
+    display: inline-block;
     font-weight: normal;
     margin-right: 15px;
     cursor: pointer;
-  }
- .check {
-      font-weight: normal;
-  cursor: pointer;
 }
 
+/* texto de la casilla */
+.check {
+    font-weight: normal;
+    cursor: pointer;
+}
 
-
-  input:focus, select:focus, textarea:focus {
-   outline: none;
+/* campo en el que escribes */
+input:focus, select:focus, textarea:focus {
+    outline: none;
     box-shadow: 0 0 6px #1b3a6b;
-  }
-  /* colores de validacion */
- input:valid, select:valid, textarea:valid {
-      border-color: #2e9e4f;
- }
+}
 
-  input:invalid, select:invalid, textarea:invalid {
-         border-color: #d93a3a;
-       background-color: #fff0f0;
- }
+/* colores de validacion */
+input:valid, select:valid, textarea:valid {
+    border-color: #2e9e4f;
+}
 
+/* campo vacio o mal */
+input:invalid, select:invalid, textarea:invalid {
+    border-color: #d93a3a;
+    background-color: #fff0f0;
+}
 
+/* casilla sin marcar */
 input[type="checkbox"]:invalid {
     outline: 2px solid #d93a3a;
- }
- form {
-
-      transition: border-color 0.4s;
-  }
-
- form:invalid {
-     border: 3px solid #d93a3a;
-
-  }
-
-  form:valid {
-	     border: 3px solid #2e9e4f;
 }
-  .estado {
+
+/* formulario (para el borde de color) */
+form {
+    transition: border-color 0.4s;
+}
+
+/* formulario con algo mal */
+form:invalid {
+    border: 3px solid #d93a3a;
+}
+
+/* formulario todo bien */
+form:valid {
+    border: 3px solid #2e9e4f;
+}
+
+/* mensaje de arriba del formulario */
+.estado {
     font-weight: bold;
     margin-bottom: 15px;
-  }
- form:invalid .estado::after {
+}
+
+/* mensaje si falta algo */
+form:invalid .estado::after {
     content: "✖ Faltan campos por rellenar o hay alguno mal";
-      color: #d93a3a;
-  }
+    color: #d93a3a;
+}
 
-
+/* mensaje si esta todo bien */
 form:valid .estado::after {
-  content: "✔ Todo correcto, ya puedes enviarlo";
+    content: "✔ Todo correcto, ya puedes enviarlo";
     color: #2e9e4f;
 }
 
-  form:invalid input[type="submit"] {
-   background-color: #999;
- }
+/* boton de enviar gris si falta algo */
+form:invalid input[type="submit"] {
+    background-color: #999;
+}
 
-
-    .borrar {
-        background-color: #0f1f3a;
-  }
+/* boton de borrar */
+.borrar {
+    background-color: #0f1f3a;
+}
 
 /* paginas de gracias */
 .gracias {
-     max-width: 650px;
-   margin: 30px auto 0 auto;
+    max-width: 650px;
+    margin: 30px auto 0 auto;
     text-align: center;
- }
-  .gracias p { margin-bottom: 15px; }
- .gracias .boton { margin: 10px 5px 0 5px; }
+}
 
+.gracias p { margin-bottom: 15px; } /* parrafos con espacio debajo */
+.gracias .boton { margin: 10px 5px 0 5px; } /* botones separados */
 
- /* boton de volver arriba */
+/* boton de volver arriba */
 .subir {
     position: fixed;
-  right: 25px;
+    right: 25px;
     bottom: 25px;
     width: 50px;
-
-
- height: 50px;
-  background-color: #1b3a6b;
+    height: 50px;
+    background-color: #1b3a6b;
     color: white;
-     font-size: 24px;
+    font-size: 24px;
     line-height: 50px;
     text-align: center;
     text-decoration: none;
-       border-radius: 50%;
-     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
     transition: background-color 0.3s, transform 0.3s;
- }
-
-
-
-  /* se mueve un poco hacia arriba */
-  .subir:hover {
-  background-color: #0f1f3a;
-     color: white;
-   transform: translateY(-5px);
-
- }
-
- .subir:active {
-      background-color: #2c5aa0;
-      color: white;
-
 }
 
-  footer {
-     background-color: #0f1f3a;
-       color: #bbb;
-	text-align: center;
+/* se mueve un poco hacia arriba */
+.subir:hover {
+    background-color: #0f1f3a;
+    color: white;
+    transform: translateY(-5px);
+}
+
+/* subir al hacer clic */
+.subir:active {
+    background-color: #2c5aa0;
+    color: white;
+}
+
+/* pie de pagina */
+footer {
+    background-color: #0f1f3a;
+    color: #bbb;
+    text-align: center;
     font-size: 14px;
-   line-height: 1.8;
-     padding: 25px;
+    line-height: 1.8;
+    padding: 25px;
     margin-top: 40px;
-
 }
-   footer a { color: #7fa8e0; }
-footer a:hover { color: white; }
 
+footer a { color: #7fa8e0; } /* enlaces del pie */
+footer a:hover { color: white; } /* enlace con el raton encima */
 
 /* movil */
- @media (max-width: 768px) {
-       header {
+@media (max-width: 768px) {
+    /* cabecera en el movil */
+    header {
         position: static;
-          flex-direction: column;
-         gap: 10px;
-         padding: 10px;
-
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px;
     }
-          .menu {
-         flex-wrap: wrap;
 
-          justify-content: center;
+    /* menu en el movil */
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
     }
-   .menu a {
-         font-size: 13px;
+
+    /* enlaces del menu mas pequeños */
+    .menu a {
+        font-size: 13px;
         padding: 8px 10px;
-  }
+    }
 
-   .carrusel {
-           height: 400px;
-   }
-  .fondo-dk {
-      font-size: 220px;
-  }
+    /* carrusel mas bajo */
+    .carrusel {
+        height: 400px;
+    }
+
+    /* DK mas pequeño */
+    .fondo-dk {
+        font-size: 220px;
+    }
+
+    /* video mas bajo */
     iframe {
-       height: 200px;
-   }
+        height: 200px;
+    }
 
-   .foto {
-
+    /* fotos mas pequeñas */
+    .foto {
         width: 220px;
-      height: 282px;
-       animation-name: girar-movil;
+        height: 282px;
+        animation-name: girar-movil;
     }
-      .fila {
 
-
-             flex-direction: column;
-	         gap: 0;
+    /* campos uno debajo de otro */
+    .fila {
+        flex-direction: column;
+        gap: 0;
     }
-           .linea {
-         flex-direction: column;
 
+    /* resumen en columna */
+    .linea {
+        flex-direction: column;
         gap: 8px;
     }
-  .detalle {
-	    flex-direction: column;
-       }
-      .detalle img {
+
+    /* foto encima de la info */
+    .detalle {
+        flex-direction: column;
+    }
+
+    /* foto a todo el ancho */
+    .detalle img {
         width: 100%;
     }
 
-
-    .bloque { padding: 20px; }
-       }
+    .bloque { padding: 20px; } /* menos relleno en el movil */
+}
